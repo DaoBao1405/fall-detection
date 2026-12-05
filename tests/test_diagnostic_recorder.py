@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 import pytest
 
-source = Path(__file__).resolve().parents[1]/'webcam_ready/20261127_quality/runtime/falldet/diagnostics.py'
+source = Path(__file__).resolve().parents[1]/'webcam_ready/20261202_improved/runtime/falldet/diagnostics.py'
 spec = importlib.util.spec_from_file_location('recording_under_test', source)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
