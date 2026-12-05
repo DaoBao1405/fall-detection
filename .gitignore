@@ -1,0 +1,20 @@
+.venv/
+.venv_colab/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+data/
+runs/
+alerts/
+backups/
+*.pt
+*.zip
+.env
+.env.*
+
+# Keep old archived webcam bundles out of git; keep the latest 20261202_improved bundle ready-to-run
+webcam_ready/20261120/
+webcam_ready/20261127_quality/
+webcam_ready/20261202_improved/models_urfd_backup/
+webcam_ready/20261202_improved/pose/yolo11n-pose_openvino_model/
+!webcam_ready/20261202_improved/models/*/best.pt

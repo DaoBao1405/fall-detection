@@ -1,0 +1,3058 @@
+{
+  "train": [
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_20_120.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_30_130.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_40_140.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_50_150.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-01-cam0_60_160.npz",
+      "label": 0,
+      "group": "fall-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-02-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-02-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-04-cam0_0_96.npz",
+      "label": 0,
+      "group": "fall-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-07-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-07-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-07-cam0_20_120.npz",
+      "label": 0,
+      "group": "fall-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-07-cam0_30_130.npz",
+      "label": 0,
+      "group": "fall-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-07-cam0_40_140.npz",
+      "label": 0,
+      "group": "fall-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-07-cam0_50_150.npz",
+      "label": 0,
+      "group": "fall-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-09-cam0_30_130.npz",
+      "label": 0,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-09-cam0_40_140.npz",
+      "label": 0,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-09-cam0_50_150.npz",
+      "label": 0,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-09-cam0_60_160.npz",
+      "label": 0,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-09-cam0_70_170.npz",
+      "label": 0,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-09-cam0_80_180.npz",
+      "label": 0,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-10-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-10-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-10-cam0_20_120.npz",
+      "label": 0,
+      "group": "fall-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-10-cam0_30_130.npz",
+      "label": 0,
+      "group": "fall-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-12-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-12-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-13-cam0_0_85.npz",
+      "label": 0,
+      "group": "fall-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-14-cam0_0_61.npz",
+      "label": 0,
+      "group": "fall-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-17-cam0_0_95.npz",
+      "label": 0,
+      "group": "fall-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-18-cam0_0_65.npz",
+      "label": 0,
+      "group": "fall-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-19-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-20-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-20-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-21-cam0_0_55.npz",
+      "label": 0,
+      "group": "fall-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-22-cam0_0_56.npz",
+      "label": 0,
+      "group": "fall-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-23-cam0_0_75.npz",
+      "label": 0,
+      "group": "fall-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-25-cam0_0_85.npz",
+      "label": 0,
+      "group": "fall-25"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-26-cam0_0_61.npz",
+      "label": 0,
+      "group": "fall-26"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-29-cam0_0_99.npz",
+      "label": 0,
+      "group": "fall-29"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-30-cam0_0_70.npz",
+      "label": 0,
+      "group": "fall-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-01-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-01-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-01-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-01-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-01-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-01-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-01"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-03-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-04-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-04-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-04-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-04-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-04-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-04-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-04"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-05-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-09-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-09-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-09-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-09-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-09-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-09-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-10-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-10"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-11-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-13-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-13"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-14-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-14"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-16-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-17-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-17"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-18-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-18"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-20-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-20"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-21-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-21"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-22-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-22"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-24-cam0_0_70.npz",
+      "label": 1,
+      "group": "adl-24"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-26-cam0_0_95.npz",
+      "label": 1,
+      "group": "adl-26"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-27-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-27"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-29-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-29"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-29-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-29"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-29-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-29"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-31-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-31"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-33-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-33"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-34-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-34"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-35-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-35"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_210_310.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_220_320.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_230_330.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_240_340.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-36-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-36"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_210_310.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_220_320.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_230_330.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_240_340.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-38-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-38"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_210_310.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_220_320.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_230_330.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-40-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-40"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-09-cam0_0_100.npz",
+      "label": 1,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-09-cam0_10_110.npz",
+      "label": 1,
+      "group": "fall-09"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-09-cam0_20_120.npz",
+      "label": 1,
+      "group": "fall-09"
+    }
+  ],
+  "val": [
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-05-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-05-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-05-cam0_20_120.npz",
+      "label": 0,
+      "group": "fall-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-05-cam0_30_130.npz",
+      "label": 0,
+      "group": "fall-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-05-cam0_40_140.npz",
+      "label": 0,
+      "group": "fall-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-05-cam0_50_150.npz",
+      "label": 0,
+      "group": "fall-05"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-06-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-15-cam0_0_71.npz",
+      "label": 0,
+      "group": "fall-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-16-cam0_0_55.npz",
+      "label": 0,
+      "group": "fall-16"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-27-cam0_0_92.npz",
+      "label": 0,
+      "group": "fall-27"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-28-cam0_0_66.npz",
+      "label": 0,
+      "group": "fall-28"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-07-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-07"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-19-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-19"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-23-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-23"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-25-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-25"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-25-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-25"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-28-cam0_0_85.npz",
+      "label": 1,
+      "group": "adl-28"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_210_310.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_220_320.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_230_330.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_240_340.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_250_350.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-37-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-37"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-39"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-39-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-39"
+    }
+  ],
+  "test": [
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_100_200.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_110_210.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_50_150.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_60_160.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_70_170.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_80_180.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-03-cam0_90_190.npz",
+      "label": 0,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-08-cam0_0_91.npz",
+      "label": 0,
+      "group": "fall-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-11-cam0_0_100.npz",
+      "label": 0,
+      "group": "fall-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-11-cam0_10_110.npz",
+      "label": 0,
+      "group": "fall-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-11-cam0_20_120.npz",
+      "label": 0,
+      "group": "fall-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-11-cam0_30_130.npz",
+      "label": 0,
+      "group": "fall-11"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/fall/fall-24-cam0_0_60.npz",
+      "label": 0,
+      "group": "fall-24"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-02-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-02"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-06-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-06"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-08-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-08"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-12-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-12"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-15-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-15"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_110_210.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_120_220.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_130_230.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_140_240.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_150_250.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_160_260.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_170_270.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_180_280.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_190_290.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_200_300.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_210_310.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_220_320.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_230_330.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_240_340.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_250_350.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_260_360.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_270_370.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_280_380.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_290_390.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_300_400.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-30-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-30"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_0_100.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_100_200.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_10_110.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_20_120.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_30_130.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_40_140.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_50_150.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_60_160.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_70_170.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_80_180.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/adl-32-cam0_90_190.npz",
+      "label": 1,
+      "group": "adl-32"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-03-cam0_0_100.npz",
+      "label": 1,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-03-cam0_10_110.npz",
+      "label": 1,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-03-cam0_20_120.npz",
+      "label": 1,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-03-cam0_30_130.npz",
+      "label": 1,
+      "group": "fall-03"
+    },
+    {
+      "path": "D:/fall-detection-main/data/poses/urfd_all_s10/no_fall/fall-03-cam0_40_140.npz",
+      "label": 1,
+      "group": "fall-03"
+    }
+  ]
+}

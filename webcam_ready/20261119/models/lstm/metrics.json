@@ -1,0 +1,67 @@
+{
+  "test": {
+    "accuracy": 0.9603174603174603,
+    "sensitivity": 0.9230769230769231,
+    "specificity": 0.9646017699115044,
+    "precision": 0.9660533910533912,
+    "recall": 0.9603174603174603,
+    "f1": 0.9621030825607909,
+    "per_class": {
+      "fall": {
+        "precision": 0.75,
+        "recall": 0.9230769230769231,
+        "f1": 0.8275862068965517,
+        "support": 13
+      },
+      "no_fall": {
+        "precision": 0.990909090909091,
+        "recall": 0.9646017699115044,
+        "f1": 0.9775784753363229,
+        "support": 113
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        1
+      ],
+      [
+        4,
+        109
+      ]
+    ]
+  },
+  "cv_pooled_test_reference": {
+    "accuracy": 0.9508196721311475,
+    "sensitivity": 0.7727272727272727,
+    "specificity": 0.9724264705882353,
+    "precision": 0.9508196721311475,
+    "recall": 0.9508196721311475,
+    "f1": 0.9508196721311475,
+    "per_class": {
+      "fall": {
+        "precision": 0.7727272727272727,
+        "recall": 0.7727272727272727,
+        "f1": 0.7727272727272727,
+        "support": 66
+      },
+      "no_fall": {
+        "precision": 0.9724264705882353,
+        "recall": 0.9724264705882353,
+        "f1": 0.9724264705882353,
+        "support": 544
+      }
+    },
+    "confusion_matrix": [
+      [
+        51,
+        15
+      ],
+      [
+        15,
+        529
+      ]
+    ]
+  },
+  "note": "test is this fold-0 checkpoint; cv reference uses five checkpoints, not the saved single checkpoint"
+}

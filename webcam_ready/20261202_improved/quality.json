@@ -1,0 +1,11 @@
+{
+  "min_visible": 8,
+  "min_torso": 3,
+  "min_leg": 1,
+  "abrupt_drop": 5,
+  "drop_period": 0.4,
+  "max_sample_gap": 0.5,
+  "min_valid_fraction": 0.9,
+  "require_mid_hip": true,
+  "brief_loss_seconds": 0.25
+}

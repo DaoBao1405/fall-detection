@@ -1,0 +1,1309 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Báo cáo phân tích dự án phát hiện ngã</title>
+<style>
+:root{color-scheme:light;--ink:#172739;--muted:#526274;--line:#dce4eb;--accent:#086b69}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:68px}body{margin:0;background:#f4f7f9;color:var(--ink);font:16px/1.85 "Segoe UI",Arial,sans-serif}
+.top{position:sticky;top:0;z-index:2;background:#fffef9f5;border-bottom:1px solid var(--line);padding:10px 24px;display:flex;justify-content:space-between;gap:16px;font-size:13px;color:var(--muted)}.top a{font-weight:600}
+main{max-width:1040px;margin:32px auto 64px;padding:44px 60px 64px;background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 5px 30px #19334d06}
+h1{font-size:36px;line-height:1.25;letter-spacing:-.7px;margin:0 0 26px;color:#153a48}h2{font-size:25px;line-height:1.4;margin:56px 0 20px;padding-top:20px;border-top:2px solid var(--line);color:#153a48}h3{font-size:19px;line-height:1.5;margin:32px 0 12px}p{margin:14px 0}a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#054e50}
+nav{padding:16px 22px;background:#eff8f7;border-radius:8px;border:1px solid #cbe1df}nav ol{columns:2;column-gap:36px;margin:0;padding-left:22px}nav li{break-inside:avoid;margin:6px 0;font-size:14px}li{padding-left:3px;margin:7px 0}strong{font-weight:650}code{font: .88em/1.5 Consolas,"Courier New",monospace;background:#eef3f6;padding:2px 5px;border-radius:4px;overflow-wrap:anywhere}pre{padding:20px 22px;background:#102d3a;color:#edf8ff;overflow:auto;border-radius:8px;font-size:13px;line-height:1.65}pre code{background:none;padding:0;color:inherit;overflow-wrap:normal;font-size:inherit}
+.table-wrap{overflow-x:auto;margin:20px 0;border:1px solid var(--line);border-radius:7px}table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.65}th,td{padding:12px 14px;vertical-align:top;border-bottom:1px solid var(--line);text-align:left}th{background:#eaf3f5;color:#194353;font-weight:650}tr:last-child td{border-bottom:0}tr:nth-child(even) td{background:#f8fafb}td code{white-space:normal}blockquote{border-left:4px solid var(--accent);padding:4px 18px;margin:22px 0;background:#f1f8f7}footer{font-size:13px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+@media(max-width:760px){main{margin:0;padding:28px 20px;border:0;border-radius:0}h1{font-size:29px}h2{font-size:23px}nav ol{columns:1}.top{padding:10px 16px}th,td{min-width:140px;padding:10px}pre{padding:16px}}
+@media print{body{background:white;font-size:10pt}.top{display:none}main{border:0;box-shadow:none;margin:0;max-width:none;padding:0}h1{font-size:24pt}h2{font-size:17pt;break-after:avoid}h3{break-after:avoid}pre{white-space:pre-wrap;background:#f0f3f5;color:#172739;border:1px solid #ccc;font-size:8pt}a{color:inherit}nav ol{columns:2}.table-wrap{overflow:visible}tr{break-inside:avoid}th{print-color-adjust:exact}footer{display:none}}
+</style></head><body>
+<div class="top"><span>FALL DETECTION · PHÂN TÍCH MÃ NGUỒN · 03/11/2026</span><a href="#top">Về đầu trang</a></div>
+<main id="top"><h1>Báo cáo đọc và phân tích toàn bộ dự án phát hiện ngã</h1>
+<p><strong>Ngày đọc:</strong> 03/11/2026.<br><strong>Thư mục:</strong> <code>D:\fall-detection-main</code>.<br><strong>Mục đích:</strong> Giải thích dự án có những phần nào, mỗi phần nhận gì, xử lý thế nào, trả ra gì và liên kết với các phần khác ra sao.</p>
+<p>Tài liệu này được viết từ mã nguồn và các tài liệu có trong thư mục dự án. Những con số thực nghiệm ở mục 15 được trích từ báo cáo cũ, chưa được chạy lại trong lần đọc này. Tài liệu mới này độc lập với <code>BAO_CAO.md</code>, tránh bị script sinh báo cáo kết quả ghi đè.</p>
+<h2>Mục lục</h2>
+<nav aria-label="Mục lục"><ol>
+<li><a href="#s01">Dự án giải quyết việc gì?</a></li>
+<li><a href="#s02">Bản đồ toàn bộ thư mục và file</a></li>
+<li><a href="#s03">Luồng dữ liệu và các định dạng trung gian</a></li>
+<li><a href="#s04">Chuẩn bị dữ liệu URFD</a></li>
+<li><a href="#s05">Mở rộng dữ liệu bằng OmniFall</a></li>
+<li><a href="#s06">Ước lượng khung xương và chọn người</a></li>
+<li><a href="#s07">Trích pose từ video thành dữ liệu huấn luyện</a></li>
+<li><a href="#s08">Tiền xử lý: từng bước biến pose thành đầu vào mô hình</a></li>
+<li><a href="#s09">Đọc dữ liệu và chia train/validation/test</a></li>
+<li><a href="#s10">Các mô hình học máy</a></li>
+<li><a href="#s11">Huấn luyện và lưu kết quả</a></li>
+<li><a href="#s12">Đánh giá, kiểm định chéo và chất lượng pose</a></li>
+<li><a href="#s13">Demo video/webcam và cơ chế cảnh báo</a></li>
+<li><a href="#s14">Các script và notebook Colab</a></li>
+<li><a href="#s15">Báo cáo cũ và ý nghĩa các kết quả</a></li>
+<li><a href="#s16">Bộ kiểm thử và trạng thái kiểm tra hiện tại</a></li>
+<li><a href="#s17">Những điểm cần hiểu đúng và phần còn thiếu</a></li>
+<li><a href="#s18">Quy trình sử dụng và thứ tự nên đọc mã</a></li>
+</ol></nav>
+<p><a id="s01"></a></p>
+<h2>1. Dự án giải quyết việc gì?</h2>
+<p>Dự án phát hiện người ngã bằng cách quan sát <strong>chuỗi chuyển động của các khớp cơ thể</strong>. Video được đưa qua một mô hình ước lượng tư thế để lấy vị trí mũi, vai, khuỷu tay, cổ tay, hông, đầu gối và cổ chân. Sau đó, một mô hình theo thời gian xem những vị trí này thay đổi thế nào để phân loại.</p>
+<p>Thiết lập chính có hai lớp:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Lớp</th>
+<th>Ý nghĩa trong thiết lập chính</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>fall</code></td>
+<td>Cửa sổ có người đang ngã hoặc đã nằm sau cú ngã, tùy quy tắc gán nhãn</td>
+</tr>
+<tr>
+<td><code>no_fall</code></td>
+<td>Các hoạt động còn lại</td>
+</tr>
+</tbody></table></div>
+<p><strong>Đơn vị dự đoán là một cửa sổ nhiều khung hình</strong>, mặc định 100 khung. Ở 30 fps, cửa sổ đầy đủ tương ứng khoảng 3,33 giây. Mô hình không chỉ kiểm tra một bức ảnh có người đang nằm hay không.</p>
+<p>Hai giai đoạn học máy được tách biệt:</p>
+<ul>
+<li><strong>Ước lượng pose:</strong> dùng trọng số YOLO Pose đã có, hoặc nhập kết quả AlphaPose chạy bên ngoài.</li>
+<li><strong>Phân loại hành động:</strong> dự án tự huấn luyện RNN/LSTM/GRU và các mô hình bổ sung trên pose đã trích.</li>
+</ul>
+<p>Trong luồng huấn luyện hiện tại, dự án không cập nhật trọng số YOLO cùng với bộ phân loại. Nó lưu pose ra đĩa trước, rồi huấn luyện bộ phân loại độc lập.</p>
+<p>Mã phục vụ nghiên cứu, so sánh thí nghiệm và demo bằng OpenCV. Thư mục hiện có chưa chứa giao diện web, API server, cơ sở dữ liệu, hệ thống đăng nhập hay dịch vụ gửi thông báo cho người chăm sóc.</p>
+<h3>Quan hệ với bài báo</h3>
+<p>Bài tham khảo chính là Lin et al., <em>A Framework for Fall Detection Based on OpenPose Skeleton and LSTM/GRU Models</em>, Applied Sciences 11(1):329, 2021. PDF 20 trang nằm ở thư mục gốc. Các phần tương ứng là: chuẩn bị dữ liệu, lấy khung xương, chọn 15 khớp, chuẩn hóa vị trí tương đối, bù khớp thiếu và phân loại bằng RNN/LSTM/GRU.</p>
+<p>Bài báo dùng OpenPose và dữ liệu trộn URFD + FDD. Dự án dùng YOLO Pose làm mặc định, có đường nhập AlphaPose và chưa triển khai bộ FDD. Vì vậy, đây là một bản tái hiện có điều chỉnh và mở rộng, không phải toàn bộ môi trường thực nghiệm gốc.</p>
+<p>Cấu hình <code>juraev2022.yaml</code> giữ hướng nghiên cứu trước đó: Transformer/stacked LSTM và bốn hành động. File <code>falldet/__init__.py</code> cũng còn mô tả theo Juraev; luồng chính trong README và cấu hình mặc định đã chuyển sang Lin 2021.</p>
+<p><a id="s02"></a></p>
+<h2>2. Bản đồ toàn bộ thư mục và file</h2>
+<h3>2.1. Tài liệu, cấu hình và đóng gói</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File/thư mục</th>
+<th>Có gì và dùng để làm gì</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>README.md</code></td>
+<td>Giới thiệu, ánh xạ bài báo sang mã, hướng dẫn cài đặt, tải dữ liệu, trích pose, train, đánh giá và demo</td>
+</tr>
+<tr>
+<td><code>BAO_CAO.md</code></td>
+<td>Báo cáo thực nghiệm cũ, gồm tái hiện bài báo, cải tiến, tổng quát hóa và các bảng kết quả</td>
+</tr>
+<tr>
+<td><code>applsci-11-00329.pdf</code></td>
+<td>Bài báo Lin et al. dùng làm nguồn tham khảo chính</td>
+</tr>
+<tr>
+<td><code>pyproject.toml</code></td>
+<td>Khai báo gói <code>falldet</code> phiên bản 0.1.0, Python &gt;= 3.10, thư viện và thiết lập pytest</td>
+</tr>
+<tr>
+<td><code>.gitignore</code></td>
+<td>Loại dữ liệu, kết quả chạy, trọng số, cache và ZIP Colab khỏi việc theo dõi mã nguồn</td>
+</tr>
+<tr>
+<td><code>configs/default.yaml</code></td>
+<td>Thiết lập chính: hai lớp, BODY15, RP, LSTM-512</td>
+</tr>
+<tr>
+<td><code>configs/juraev2022.yaml</code></td>
+<td>Thiết lập bốn lớp, COCO17, Transformer và stacked LSTM</td>
+</tr>
+<tr>
+<td><code>docs/figures/</code></td>
+<td>Năm biểu đồ kết quả đã được sinh trước đây</td>
+</tr>
+<tr>
+<td><code>notebooks/colab_train.ipynb</code></td>
+<td>Notebook 11 ô hướng dẫn sử dụng Google Drive và GPU Colab</td>
+</tr>
+<tr>
+<td><code>tests/test_pipeline.py</code></td>
+<td>17 hàm test, một số được tham số hóa thành nhiều trường hợp</td>
+</tr>
+</tbody></table></div>
+<p><code>pyproject.toml</code> khai báo các thư viện chính: PyTorch, NumPy, scikit-learn, PyYAML, tqdm, OpenCV và Ultralytics. Nhóm <code>dev</code> thêm pytest; nhóm <code>omnifall</code> thêm OmniFall và imageio-ffmpeg. Script vẽ báo cáo còn dùng Matplotlib nhưng thư viện này chưa được khai báo trực tiếp trong danh sách phụ thuộc.</p>
+<h3>2.2. Các module trong <code>falldet/</code></h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Module</th>
+<th>Trách nhiệm chính</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>__init__.py</code></td>
+<td>Mô tả package</td>
+</tr>
+<tr>
+<td><code>constants.py</code></td>
+<td>Tên khớp, ánh xạ COCO17 → BODY15, cặp trái/phải và cạnh khung xương</td>
+</tr>
+<tr>
+<td><code>config.py</code></td>
+<td>Đọc/ghi YAML, áp dụng tham số ghi đè từ dòng lệnh</td>
+</tr>
+<tr>
+<td><code>urfd.py</code></td>
+<td>Tải URFD, tách RGB, gán nhãn và cắt cửa sổ</td>
+</tr>
+<tr>
+<td><code>omnifall.py</code></td>
+<td>Đọc nhãn/split OmniFall và tạo danh sách đoạn video</td>
+</tr>
+<tr>
+<td><code>pose.py</code></td>
+<td>Chạy YOLO Pose, nhập AlphaPose JSON và chọn một người</td>
+</tr>
+<tr>
+<td><code>extract_poses.py</code></td>
+<td>Điều phối trích pose và lưu <code>.npz</code></td>
+</tr>
+<tr>
+<td><code>preprocess.py</code></td>
+<td>Lọc khớp, nội suy, chuẩn hóa, đặc trưng chuyển động, tăng cường dữ liệu</td>
+</tr>
+<tr>
+<td><code>dataset.py</code></td>
+<td>Quét pose, nạp dữ liệu, chia tập theo nhóm và trả tensor</td>
+</tr>
+<tr>
+<td><code>models.py</code></td>
+<td>Các kiến trúc mạng và chức năng lưu/nạp checkpoint</td>
+</tr>
+<tr>
+<td><code>train.py</code></td>
+<td>Vòng lặp huấn luyện, chọn checkpoint và đánh giá test</td>
+</tr>
+<tr>
+<td><code>evaluate.py</code></td>
+<td>Đánh giá checkpoint trên tập test cũ hoặc pose của bộ dữ liệu khác</td>
+</tr>
+<tr>
+<td><code>cv.py</code></td>
+<td>Kiểm định chéo K phần, gộp kết quả và thống kê độ dao động</td>
+</tr>
+<tr>
+<td><code>metrics.py</code></td>
+<td>Chỉ số phân loại và chất lượng pose</td>
+</tr>
+<tr>
+<td><code>pose_quality.py</code></td>
+<td>So sánh confidence và tỷ lệ khớp thiếu giữa các thư mục pose</td>
+</tr>
+<tr>
+<td><code>summarize.py</code></td>
+<td>Gom nhiều run thành bảng Markdown và CSV</td>
+</tr>
+<tr>
+<td><code>demo.py</code></td>
+<td>Đọc video/webcam, dự đoán liên tục, vẽ pose và cảnh báo</td>
+</tr>
+</tbody></table></div>
+<h3>2.3. Các script trong <code>scripts/</code></h3>
+<p>Có bảy script: <code>lin2021_experiments.sh</code>, <code>normalization_seeds.sh</code>, <code>improve_experiments.sh</code>, <code>generalization.sh</code>, <code>omnifall_pipeline.sh</code>, <code>make_colab_bundle.sh</code> và <code>make_report.py</code>. Mục 14 giải thích riêng từng script.</p>
+<p><strong>Trạng thái thư mục tại thời điểm đọc:</strong> có 38 file trước khi thêm báo cáo này; không có <code>.codegraph/</code>, <code>data/</code>, <code>runs/</code> hoặc trọng số <code>.pt</code>. Dữ liệu và checkpoint được <code>.gitignore</code> bỏ qua nên bản mã nguồn này chưa chứa những đầu vào cần để chạy demo ngay.</p>
+<p><a id="s03"></a></p>
+<h2>3. Luồng dữ liệu và các định dạng trung gian</h2>
+<pre><code class="language-text">                         CHUẨN BỊ VÀ HUẤN LUYỆN
+URFD / OmniFall / video tự có
+           |
+           v
+Video RGB + CSV xác định đoạn, nhãn, nhóm và split
+           |
+           v
+YOLO Pose hoặc AlphaPose JSON
+           |
+           v
+Pose .npz: keypoints có dạng (T, 17, 3)
+           |
+           v
+Chia train / validation / test
+           |
+           v
+Tiền xử lý từng mẫu -&gt; tensor (seq_len, features)
+           |
+           v
+Huấn luyện -&gt; checkpoint + cấu hình + split + metrics
+
+                              KHI DEMO
+Video / webcam -&gt; pose -&gt; cửa sổ trượt -&gt; tiền xử lý theo checkpoint
+              -&gt; mô hình -&gt; xác suất ngã -&gt; đếm lần liên tiếp -&gt; cảnh báo
+</code></pre>
+<h3>3.1. CSV mô tả đoạn video</h3>
+<p>CSV không chứa pose. Nó cho biết phải đọc phần nào của video và nhãn của phần đó:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Trường</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>video</code></td>
+<td>Đường dẫn video tương đối với thư mục gốc truyền cho <code>--videos</code></td>
+</tr>
+<tr>
+<td><code>label</code></td>
+<td>Tên lớp, chẳng hạn <code>fall</code></td>
+</tr>
+<tr>
+<td><code>start</code>, <code>end</code></td>
+<td>Vị trí khung bắt đầu và kết thúc; <code>end</code> không được lấy vào đoạn</td>
+</tr>
+<tr>
+<td><code>start_sec</code>, <code>end_sec</code></td>
+<td>Có thể dùng thay cặp trên khi muốn chỉ thời gian bằng giây</td>
+</tr>
+<tr>
+<td><code>split</code></td>
+<td>Tùy chọn: <code>train</code>, <code>val</code>, <code>test</code></td>
+</tr>
+<tr>
+<td><code>group</code></td>
+<td>Nhóm nguồn để tránh đưa các đoạn liên quan sang hai tập khác nhau</td>
+</tr>
+</tbody></table></div>
+<p>Ví dụ cửa sổ từ khung 10 đến trước khung 110 có 100 khung:</p>
+<pre><code class="language-csv">video,label,start,end,group
+fall-01-cam0.mp4,fall,10,110,fall-01
+</code></pre>
+<h3>3.2. File pose <code>.npz</code></h3>
+<p><code>extract_poses.py</code> lưu:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Khóa</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>keypoints</code></td>
+<td>Mảng <code>float32</code> <code>(T,17,3)</code>, mỗi khớp là <code>(x,y,confidence)</code></td>
+</tr>
+<tr>
+<td><code>fps</code></td>
+<td>Tốc độ lấy mẫu sau khi áp dụng <code>frame-step</code></td>
+</tr>
+<tr>
+<td><code>size</code></td>
+<td><code>(width,height)</code> của ảnh mà tọa độ pose đang tham chiếu</td>
+</tr>
+<tr>
+<td><code>group</code></td>
+<td>Nhóm nguồn của đoạn</td>
+</tr>
+<tr>
+<td><code>source</code></td>
+<td>Đường dẫn video gốc</td>
+</tr>
+</tbody></table></div>
+<p>Hai cấu trúc thư mục được dùng là <code>&lt;root&gt;/&lt;class&gt;/*.npz</code> và <code>&lt;root&gt;/&lt;split&gt;/&lt;class&gt;/*.npz</code>. Dữ liệu khớp thiếu được biểu diễn bằng số 0. Không phát hiện được người thì toàn bộ 17 khớp của khung đó bằng 0.</p>
+<h3>3.3. Tensor đi vào mạng</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Thiết lập</th>
+<th>Kích thước một mẫu</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mặc định Lin</td>
+<td><code>(100,30)</code> = 100 khung × 15 khớp × 2 tọa độ</td>
+</tr>
+<tr>
+<td>Lin + toàn bộ đặc trưng chuyển động</td>
+<td><code>(100,36)</code> = 30 tọa độ + 6 giá trị bổ sung</td>
+</tr>
+<tr>
+<td>Juraev</td>
+<td><code>(25,51)</code> = 25 khung × 17 khớp × 3 giá trị, gồm confidence</td>
+</tr>
+</tbody></table></div>
+<p>Khi gom <code>B</code> mẫu thành một batch, mạng nhận <code>(B,T,F)</code>. Đầu ra là <code>(B,C)</code> điểm số cho <code>C</code> lớp.</p>
+<p><a id="s04"></a></p>
+<h2>4. Chuẩn bị dữ liệu URFD — <code>falldet/urfd.py</code></h2>
+<h3>4.1. Đầu vào và đầu ra</h3>
+<p>Module biết danh sách 30 chuỗi ngã <code>fall-01</code> đến <code>fall-30</code> và 40 chuỗi sinh hoạt <code>adl-01</code> đến <code>adl-40</code>. Nó tải dữ liệu từ địa chỉ URFD được khai báo trong mã cùng hai file nhãn theo khung của camera 0.</p>
+<p>Khi chạy thông thường, module tạo:</p>
+<pre><code class="language-text">data/urfd/
+  raw/              file tải về và nhãn gốc
+  videos/           video RGB đã chuyển đổi
+  segments.csv      các cửa sổ và nhãn để trích pose
+</code></pre>
+<h3>4.2. Cách tải và tách RGB</h3>
+<p><code>download()</code> dùng lại file đã có nếu kích thước lớn hơn 0; khi tải mới, ghi vào <code>.part</code> rồi đổi tên. Nó thử tối đa ba lần với thời gian chờ tăng dần khi gặp lỗi I/O.</p>
+<p><code>write_rgb_video()</code> có hai chế độ:</p>
+<ul>
+<li><strong>MP4 gốc:</strong> mỗi khung ghép ảnh độ sâu bên trái và RGB bên phải. Mã lấy nửa phải rồi ghi video RGB, 30 fps.</li>
+<li><strong><code>--rgb-zip</code>:</strong> đọc ảnh PNG trong ZIP theo thứ tự tên rồi ghép thành MP4, 30 fps. Cách này dùng ảnh RGB độ phân giải gốc cao hơn.</li>
+</ul>
+<p>Module không huấn luyện trên ảnh độ sâu và không dùng dữ liệu gia tốc đi kèm URFD trong pipeline hiện tại.</p>
+<h3>4.3. Cắt cửa sổ</h3>
+<p><code>make_segments()</code> mặc định tạo cửa sổ 100 khung, bắt đầu cách nhau 10 khung. Hai cửa sổ liên tiếp có thể chồng lên nhau 90 khung. Nếu video ngắn hơn 100 khung, mã vẫn tạo một cửa sổ ngắn; bước tiền xử lý về sau sẽ lấy mẫu lại cho đủ độ dài.</p>
+<p><code>group</code> được đặt là tên chuỗi, ví dụ <code>fall-01</code>, không chứa số camera. Nhờ đó, hai góc quay của cùng một cú ngã có thể được giữ cùng nhóm khi chia theo video.</p>
+<h3>4.4. Gán nhãn ngã</h3>
+<p>Nhãn khung gốc được đọc theo chỉ số bắt đầu từ 1: <code>-1</code> chưa nằm, <code>0</code> đang ngã, <code>1</code> đã nằm. Cửa sổ từ video sinh hoạt luôn là <code>no_fall</code>. Với video ngã:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th><code>--fall-rule</code></th>
+<th>Cách xử lý</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>down</code> — mặc định</td>
+<td>Có khung <code>0</code> hoặc <code>1</code> thì là <code>fall</code>; còn lại là <code>no_fall</code></td>
+</tr>
+<tr>
+<td><code>event</code></td>
+<td>Có khung <code>0</code> thì là <code>fall</code>; chỉ có nằm mà không có đang ngã thì bỏ cửa sổ; còn lại là <code>no_fall</code></td>
+</tr>
+<tr>
+<td><code>sequence</code></td>
+<td>Mọi cửa sổ trong video ngã đều là <code>fall</code></td>
+</tr>
+</tbody></table></div>
+<p>Hệ quả: với <code>down</code>, mô hình học cả trạng thái sau khi ngã. Muốn đánh giá riêng thời điểm đang rơi cần lựa chọn nhãn và giao thức khác.</p>
+<h3>4.5. Cân bằng dữ liệu và cắt lại từ pose</h3>
+<p><code>balance()</code> lấy số cửa sổ của lớp ít nhất rồi chọn ngẫu nhiên cùng số lượng ở mỗi lớp, với seed xác định. Đây là <strong>bỏ bớt mẫu lớp đông</strong>, không sinh thêm cú ngã. <code>--no-balance</code> giữ tất cả cửa sổ.</p>
+<p><code>--from-poses</code> gọi <code>cut_pose_windows()</code> để cắt cửa sổ từ pose toàn video đã lưu. Mục đích là thử stride hoặc quy tắc nhãn khác mà không chạy YOLO lại. File pose toàn video phải tuân theo tên mà hàm đang phân tích, chẳng hạn <code>fall-01-cam0_0_160.npz</code>.</p>
+<p>Camera 1 chỉ được thêm cho các chuỗi ngã; sinh hoạt chỉ có camera 0. Mã áp dụng nhãn thời gian từ camera 0 cho cùng chuỗi ở camera 1, nên luồng này giả định các góc quay được căn thời gian tương ứng.</p>
+<p><a id="s05"></a></p>
+<h2>5. Mở rộng dữ liệu bằng OmniFall — <code>falldet/omnifall.py</code></h2>
+<p>Module này <strong>chuẩn bị danh sách đoạn từ nhãn</strong>, không tự tải toàn bộ video. Phần tải video do lệnh ngoài <code>omnifall prepare</code> thực hiện.</p>
+<h3>5.1. Nguồn và cách đọc</h3>
+<p>Mã hỗ trợ các tên thành phần: <code>caucafall</code>, <code>cmdfall</code>, <code>edf</code>, <code>GMDCSA24</code>, <code>le2i</code>, <code>mcfd</code>, <code>occu</code>, <code>up_fall</code>, <code>OOPS</code>, <code>of-syn</code>. Hàm <code>fetch()</code> tải và cache CSV nhãn/split từ địa chỉ Hugging Face khai báo trong mã. File không có và trả HTTP 404 được biểu diễn là <code>None</code>.</p>
+<p><code>split_paths()</code> đọc danh sách video thuộc train/val/test. Dữ liệu thật dùng split <code>cs</code> theo người hoặc <code>cv</code> theo góc nhìn. Dữ liệu tổng hợp có lựa chọn <code>random</code>, <code>cross_age</code>, <code>cross_ethnicity</code>, <code>cross_bmi</code>.</p>
+<h3>5.2. Chuyển hệ nhãn</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Chế độ</th>
+<th>Kết quả</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>binary</code></td>
+<td><code>fall</code> và <code>fallen</code> → <code>fall</code>; 14 nhãn còn lại → <code>no_fall</code></td>
+</tr>
+<tr>
+<td><code>paper4</code></td>
+<td>Chỉ giữ <code>fall</code>, <code>stand_up</code>, <code>lie_down</code>, <code>walk</code>, đổi thành bốn tên lớp của cấu hình Juraev</td>
+</tr>
+<tr>
+<td><code>core10</code></td>
+<td>Giữ 10 nhãn đầu của danh sách taxonomy khai báo trong module</td>
+</tr>
+</tbody></table></div>
+<p>Lưu ý: CLI <code>falldet.omnifall</code> mặc định <code>paper4</code> và cửa sổ 2 giây; script <code>omnifall_pipeline.sh</code> chủ động đổi mặc định thành <code>binary</code> và 3,333 giây. Chạy riêng module mà bỏ tùy chọn sẽ khác pipeline chính hai lớp.</p>
+<h3>5.3. Biến đoạn gán nhãn thành cửa sổ</h3>
+<p><code>build_segments()</code> thực hiện tuần tự:</p>
+<ol>
+<li>Đọc nhãn từng thành phần và danh sách video ở từng split.</li>
+<li>Bỏ video không thuộc split yêu cầu, nhãn không thuộc ánh xạ và đoạn ngắn hơn ngưỡng; mặc định ngưỡng là 0,3 giây.</li>
+<li>Nếu có <code>--age-groups</code>, chỉ giữ dòng có nhóm tuổi tương ứng. Thành phần không có trường tuổi sẽ bị loại khi bật bộ lọc.</li>
+<li>Tạo nhóm theo <code>dataset/subjectN</code> khi có ID người; nếu không có ID hợp lệ thì nhóm theo video.</li>
+<li>Dùng <code>make_windows()</code> để tạo cửa sổ và ghi CSV gồm đường dẫn video, nhãn, thời gian, split, group.</li>
+</ol>
+<p>Đoạn ngắn hơn cửa sổ được nới hai phía quanh tâm, chặn thời điểm bắt đầu không âm. Đoạn dài bị chia thành các cửa sổ liên tiếp, tối đa năm cửa sổ mặc định; phần dư cuối không đủ một cửa sổ bị bỏ. Việc nới đoạn ngắn có thể lấy cả khung ngoài khoảng nhãn gốc. Module không biết độ dài video để chặn mốc kết thúc; việc đọc video và bỏ clip quá ngắn được xử lý ở bước trích pose.</p>
+<p><a id="s06"></a></p>
+<h2>6. Ước lượng khung xương và chọn người — <code>falldet/pose.py</code></h2>
+<h3>6.1. YOLO Pose</h3>
+<p><code>YoloPoseEstimator</code> tạo mô hình Ultralytics từ tên hoặc đường dẫn trọng số. Mặc định trong mã là <code>yolo11m-pose.pt</code>, ngưỡng phát hiện người <code>0.25</code>, kích thước suy luận <code>960</code>. README còn hướng dẫn dùng bản <code>n</code> để giảm chi phí trên CPU.</p>
+<p>Mỗi lần gọi với một ảnh, estimator lấy các bounding box, confidence phát hiện và keypoint từ YOLO. Kết quả cuối của module chỉ là <strong>một người</strong>, có dạng <code>(17,3)</code>.</p>
+<h3>6.2. Khi có nhiều người</h3>
+<p><code>select_person()</code> chọn theo hai bước:</p>
+<ol>
+<li>Nếu đã chọn người ở khung trước, tính IoU giữa hộp cũ và mọi hộp mới. Nếu IoU lớn nhất đạt <code>0.3</code>, chọn người có IoU đó.</li>
+<li>Nếu không khớp được, chọn hộp có tích <code>confidence × diện tích</code> lớn nhất.</li>
+</ol>
+<p>IoU đo phần giao chia phần hợp của hai hộp. Cách này giúp bám người cũ khi họ chuyển động vừa phải, đồng thời ưu tiên người lớn/rõ trong ảnh khi chưa có dấu vết trước đó.</p>
+<p>Đây là cách theo dõi đơn giản bằng hộp, chưa có ID bền vững cho nhiều người. Nếu mất phát hiện, estimator trả mảng 0 nhưng vẫn giữ hộp trước đó. <code>reset()</code> được gọi khi bắt đầu trích một video mới.</p>
+<h3>6.3. Nhập AlphaPose</h3>
+<p><code>load_alphapose_json()</code> đọc danh sách phát hiện JSON, lấy số khung từ tên ảnh, gom các người theo khung rồi áp dụng cách chọn người tương tự. Nếu không có hộp, hộp được suy ra từ các khớp nhìn thấy. Khung không có phát hiện được điền 0.</p>
+<p>Hàm lấy tối đa 17 khớp đầu, theo giả định định dạng đầu vào tương thích thứ tự COCO. Nó không chạy AlphaPose, không chuyển đổi mọi hệ khớp tùy ý và đang giả định tên ảnh có stem đổi được thành số khung.</p>
+<p><a id="s07"></a></p>
+<h2>7. Trích pose thành dữ liệu huấn luyện — <code>falldet/extract_poses.py</code></h2>
+<h3>7.1. Hai cách cung cấp video</h3>
+<ul>
+<li><strong>Đã cắt sẵn theo lớp:</strong> <code>&lt;videos&gt;/&lt;class&gt;/&lt;video&gt;.mp4</code>. Mỗi video là một mẫu, nhãn lấy từ tên thư mục lớp.</li>
+<li><strong>Video dài + CSV:</strong> một video có thể chứa nhiều đoạn khác nhau, nhãn và split lấy từ CSV.</li>
+</ul>
+<p>Các đuôi được nhận khi quét thư mục là <code>.mp4</code>, <code>.avi</code>, <code>.mov</code>, <code>.mkv</code>, <code>.mpg</code>, <code>.mpeg</code>.</p>
+<h3>7.2. Cách xử lý trong <code>main()</code></h3>
+<ol>
+<li><code>list_videos()</code> gom các đoạn theo video nguồn.</li>
+<li>Đọc fps và kích thước ảnh bằng <code>video_info()</code>.</li>
+<li>Chuyển thời gian giây thành chỉ số khung bằng cách nhân fps và làm tròn, nếu CSV dùng giây.</li>
+<li>Bỏ các output đã tồn tại, trừ khi có <code>--overwrite</code>.</li>
+<li>Xác định khoảng từ đầu sớm nhất đến cuối muộn nhất của các đoạn cần làm.</li>
+<li>Chạy YOLO trên khoảng đó một lượt hoặc đọc AlphaPose JSON rồi lấy khoảng tương ứng.</li>
+<li>Cắt mảng pose thành từng đoạn, bỏ clip có ít hơn bốn khung đã lấy mẫu mặc định.</li>
+<li>Ghi <code>.npz</code> dưới thư mục split/lớp và in thống kê đã ghi, video thiếu, clip quá ngắn.</li>
+</ol>
+<p>Ưu điểm là các cửa sổ chồng nhau không làm YOLO phải xử lý lại cùng khung cho từng cửa sổ. Mã giữ pose của khoảng xử lý trong RAM trước khi cắt.</p>
+<h3>7.3. Các tham số ảnh hưởng dữ liệu</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tham số</th>
+<th>Tác động</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>--frame-step N</code></td>
+<td>Chỉ chạy pose trên mỗi N khung; <code>fps</code> lưu lại được chia N</td>
+</tr>
+<tr>
+<td><code>--resize-width</code></td>
+<td>Thu nhỏ ảnh rộng hơn ngưỡng, giữ tỷ lệ; <code>0</code> tắt bước này</td>
+</tr>
+<tr>
+<td><code>--imgsz</code></td>
+<td>Kích thước suy luận truyền cho YOLO, khác bước resize ảnh trước đó</td>
+</tr>
+<tr>
+<td><code>--min-frames</code></td>
+<td>Bỏ đoạn còn quá ít khung sau lấy mẫu</td>
+</tr>
+<tr>
+<td><code>--backend alphapose</code></td>
+<td>Đọc kết quả JSON, cần <code>--alphapose-dir</code></td>
+</tr>
+</tbody></table></div>
+<p>Kích thước <code>size</code> lưu trong <code>.npz</code> được cập nhật theo ảnh thực sự dùng để đo pose. Điều này cần thiết vì RP và các đặc trưng chuyển động dùng kích thước ảnh để chuẩn hóa tọa độ.</p>
+<p><a id="s08"></a></p>
+<h2>8. Tiền xử lý — <code>falldet/preprocess.py</code></h2>
+<p>Đây là phần biến pose thô thành dữ liệu mà mạng có thể học. Hàm trung tâm là <code>prepare_sequence()</code>, được dùng chung khi train, evaluate và demo.</p>
+<h3>8.1. Thứ tự thực hiện chính xác</h3>
+<pre><code class="language-text">Pose thô
+ -&gt; loại khớp confidence thấp
+ -&gt; chọn COCO17 hoặc chuyển BODY15
+ -&gt; nội suy nếu bật
+ -&gt; cắt ngẫu nhiên đoạn thời gian nếu bật tăng cường
+ -&gt; lấy mẫu lại về seq_len
+ -&gt; tính đặc trưng chuyển động trên tọa độ trước RP
+ -&gt; chuẩn hóa tọa độ
+ -&gt; lật trái/phải và thêm nhiễu nếu được cấu hình
+ -&gt; bỏ confidence nếu cấu hình yêu cầu
+ -&gt; trải phẳng các khớp và nối đặc trưng bổ sung
+</code></pre>
+<h3>8.2. Loại khớp không đáng tin</h3>
+<p><code>mask_low_confidence()</code> đặt cả <code>(x,y,confidence)</code> về 0 nếu confidence thấp hơn <code>conf_thr</code>, mặc định <code>0.3</code>. Việc này giúp một khớp dự đoán sai với điểm thấp không bị xem như tọa độ thật.</p>
+<h3>8.3. Chọn 15 khớp cơ thể</h3>
+<p><code>to_body15()</code> giữ mũi; cổ; hai vai, khuỷu tay, cổ tay; hông giữa; hai hông, đầu gối và cổ chân. So với COCO17, các khớp mắt và tai được bỏ, cổ và hông giữa được dựng thêm:</p>
+<pre><code class="language-text">cổ       = trung điểm hai vai
+hông giữa = trung điểm hai hông
+</code></pre>
+<p>Điểm dựng chỉ hợp lệ khi cả hai điểm nguồn đều nhìn thấy. Confidence của nó bằng confidence nhỏ hơn trong hai nguồn. Nếu thiếu một hông thì hông giữa vẫn là khớp thiếu.</p>
+<p><code>constants.py</code> cố định thứ tự BODY15, chỉ số hông giữa là 8, các cặp trái/phải và các cạnh dùng để vẽ khung xương. Các module cần tuân thủ cùng thứ tự này.</p>
+<h3>8.4. Nội suy khớp thiếu</h3>
+<p><code>interpolate_missing()</code> xét riêng từng khớp trên toàn chuỗi:</p>
+<ul>
+<li>Cần ít nhất hai lần phát hiện khớp.</li>
+<li>Không nội suy nếu tỷ lệ thiếu vượt <code>max_missing</code>, mặc định <code>0.67</code>.</li>
+<li>Chỉ lấp khoảng trống nằm giữa lần xuất hiện đầu và cuối, không suy đoán kéo dài ở hai đầu.</li>
+<li>Nội suy tuyến tính cả x, y và confidence.</li>
+</ul>
+<p>Ví dụ cổ tay có x = 10 ở khung 1 và x = 30 ở khung 3 thì khung 2 được lấp x = 20. Nếu chuyển động đổi chiều trong khoảng bị mất, đường thẳng có thể làm sai hình dạng chuyển động. Vì vậy bù thêm khớp không đương nhiên làm phân loại tốt hơn.</p>
+<p>Cấu hình chính tắt nội suy. Tuy nhiên <code>PREPROCESS_DEFAULTS</code> trong mã đặt nội suy là <code>True</code>; khi người gọi truyền một cấu hình thiếu khóa này, mặc định ở mức hàm sẽ khác YAML chính.</p>
+<h3>8.5. Lấy mẫu lại theo thời gian</h3>
+<p><code>resample()</code> dùng các chỉ số cách đều trên chiều thời gian rồi làm tròn để đưa mọi clip về <code>seq_len</code>. Đoạn dài bị lấy thưa, đoạn ngắn có thể lặp lại khung. Đây là chọn/lặp khung, không phải nội suy tọa độ giữa hai khung. Chuỗi rỗng trả về tensor pose toàn 0 với độ dài cần thiết.</p>
+<h3>8.6. Các kiểu chuẩn hóa</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Kiểu</th>
+<th>Xử lý</th>
+<th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>none</code></td>
+<td>Giữ tọa độ pixel</td>
+<td>Làm mốc so sánh với dữ liệu chưa chuẩn hóa</td>
+</tr>
+<tr>
+<td><code>minmax</code></td>
+<td>Với mỗi trục, lấy min/max trên mọi khớp nhìn thấy của cả chuỗi; tính <code>(v-min)/(max-min)</code></td>
+<td>Đưa các giá trị nhìn thấy về khoảng 0–1</td>
+</tr>
+<tr>
+<td><code>uniform</code></td>
+<td>Như min-max nhưng hai trục dùng chung độ rộng lớn nhất</td>
+<td>Giữ tỷ lệ hình học theo tọa độ đầu vào tốt hơn min-max riêng từng trục</td>
+</tr>
+<tr>
+<td><code>rp</code></td>
+<td>Đổi hệ kích thước, dời khung xương theo điểm tham chiếu từng khung, tùy chọn chia theo kích thước</td>
+<td>Giảm ảnh hưởng vị trí người trong khung hình</td>
+</tr>
+</tbody></table></div>
+<p>Các khớp thiếu được giữ 0, không tham gia tính min/max. Với min-max, độ rộng gần 0 được chặn ít nhất <code>1e-6</code> để tránh chia 0.</p>
+<h3>8.7. RP hoạt động thế nào?</h3>
+<p>Giả sử ảnh nguồn có kích thước <code>(W,H)</code>:</p>
+<ol>
+<li>Đổi tọa độ sang khung chuẩn 640×480: <code>x *= 640/W</code>, <code>y *= 480/H</code>.</li>
+<li>Mỗi khung chọn hông giữa làm điểm tham chiếu. Nếu thiếu hông giữa, dùng trung bình các khớp nhìn thấy.</li>
+<li>Dời mọi khớp hợp lệ để điểm tham chiếu nằm ở <code>(320,240)</code>.</li>
+<li>Nếu <code>rp_scale=true</code>, chia x cho 640 và y cho 480. Điểm tham chiếu khi đó ở <code>(0.5,0.5)</code>.</li>
+</ol>
+<p>Ví dụ người đứng bên trái và bên phải nhưng có cùng tư thế sẽ có biểu diễn gần nhau sau khi dời tâm. Cách này giảm tín hiệu vị trí tuyệt đối, bao gồm cả dịch chuyển hông xuống dưới khi ngã.</p>
+<p>Mã không cắt giá trị RP vào khoảng <code>[0,1]</code>. Khớp ở xa điểm tham chiếu vẫn có thể nằm ngoài khoảng này sau dịch chuyển, dù chú thích trong mã mô tả kết quả theo khoảng 0–1.</p>
+<h3>8.8. Đặc trưng chuyển động bổ sung</h3>
+<p>Các đặc trưng được tính <strong>trước RP</strong>, để giữ lại thông tin mà việc đưa hông về tâm sẽ xóa:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tên</th>
+<th>Cách tính</th>
+<th align="right">Số chiều</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hip_y</code></td>
+<td>Tung độ hông giữa chia chiều cao ảnh; 0 ở trên, 1 ở dưới</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td><code>hip_vy</code></td>
+<td>Chênh lệch <code>hip_y</code> hai bước thời gian liên tiếp × 10</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td><code>neck_vy</code></td>
+<td>Chênh lệch tung độ cổ đã chuẩn hóa × 10</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td><code>aspect</code></td>
+<td>Log tỷ lệ cao/rộng của hộp bao các khớp hợp lệ trong tọa độ ảnh chuẩn hóa; giới hạn từ -2 đến 2</td>
+<td align="right">1</td>
+</tr>
+<tr>
+<td><code>torso</code></td>
+<td>Sin và cos của hướng từ hông đến cổ so với chiều thẳng đứng</td>
+<td align="right">2</td>
+</tr>
+</tbody></table></div>
+<p>Các giá trị hông/cổ bị thiếu được điền bằng giá trị hợp lệ gần trước đó; đoạn đầu dùng giá trị hợp lệ đầu tiên, cả chuỗi không có thì bằng 0.</p>
+<p>Tên <code>vy</code> ở đây chỉ là thay đổi tọa độ theo <strong>bước sau lấy mẫu lại</strong>, không phải vận tốc mét/giây và cũng không nhân với fps thật. So sánh video có thời lượng cửa sổ khác nhau cần nhớ điều này.</p>
+<h3>8.9. Tăng cường dữ liệu</h3>
+<p>Mã hỗ trợ ba thao tác:</p>
+<ul>
+<li>Cắt ngẫu nhiên một đoạn còn ít nhất tỷ lệ <code>crop_min</code>, sau đó lấy mẫu lại.</li>
+<li>Lật ngang với xác suất <code>flip_prob</code>, đồng thời đổi tên khớp trái/phải và đổi dấu thành phần sin của góc thân.</li>
+<li>Cộng nhiễu Gaussian vào x/y của khớp nhìn thấy với độ lệch chuẩn <code>noise_std</code>.</li>
+</ul>
+<p>Tăng cường chỉ được truyền cho tập train. Validation/test không bị biến đổi ngẫu nhiên.</p>
+<p>Chỉ đặt <code>augment.enabled=true</code> không tự bật tất cả thao tác: mặc định ở mức hàm là <code>crop_min=1</code>, <code>flip_prob=0</code>, <code>noise_std=0</code>. Các run D2/H5 trong script hiện tại chỉ đặt thêm nhiễu <code>0.005</code>, chưa đặt xác suất lật hay tỷ lệ crop.</p>
+<p><a id="s09"></a></p>
+<h2>9. Đọc dữ liệu và chia tập — <code>falldet/dataset.py</code></h2>
+<h3>9.1. Biểu diễn mẫu và nạp dữ liệu</h3>
+<p><code>Sample</code> gồm <code>path</code>, số thứ tự nhãn <code>label</code> và <code>group</code>. <code>scan_pose_dir()</code> quét file <code>.npz</code> theo danh sách lớp trong cấu hình. Nhãn số lấy theo thứ tự lớp, ví dụ mặc định <code>fall=0</code>, <code>no_fall=1</code>. Group lấy từ file; nếu không có thì dùng stem tên file.</p>
+<p><code>PoseSequenceDataset</code> nạp pose và kích thước của mọi clip vào RAM ngay khi khởi tạo. Mỗi lần lấy mẫu, <code>__getitem__()</code> gọi <code>prepare_sequence()</code> rồi trả tensor và nhãn. Thiết kế này thuận tiện cho bộ nhỏ; bộ dữ liệu lớn sẽ cần đủ RAM vì chưa có cơ chế đọc lười từng clip từ đĩa.</p>
+<h3>9.2. Chia theo video để tránh rò rỉ</h3>
+<p><code>_holdout()</code> dùng <code>StratifiedGroupKFold</code> để giữ các mẫu cùng group ở cùng phía, đồng thời cố gắng giữ tỷ lệ lớp. Nó chọn fold đầu làm tập giữ lại để test/validation.</p>
+<p><code>split_samples()</code> chia test trước, sau đó lấy validation từ phần train còn lại. Do đó <code>val_size=0.1</code> là tỷ lệ gần đúng trên phần còn lại sau test, không phải 10% toàn bộ dữ liệu ban đầu.</p>
+<p>Ví dụ cùng video tạo 10 cửa sổ chồng nhau: nếu chia từng cửa sổ, các khung gần giống có thể xuất hiện cả train lẫn test. Chia theo group đưa cả 10 cửa sổ về cùng tập, giảm khả năng đo kết quả quá lạc quan.</p>
+<p>Khi <code>group_split=false</code>, mã thay group của mỗi mẫu bằng đường dẫn riêng trước khi chia. Như vậy các cửa sổ cùng video có thể tách sang hai phía. Trong lệnh <code>train</code>, cách chia vẫn dùng <code>StratifiedGroupKFold</code> với mỗi mẫu là một nhóm; trong lệnh <code>cv</code>, chế độ theo cửa sổ dùng trực tiếp <code>StratifiedKFold</code>.</p>
+<p>Tỷ lệ giữ lại là gần đúng: số fold được tính bằng <code>round(1/frac)</code>, tối thiểu 2. Ví dụ yêu cầu 0,3 sẽ gần một phần ba, chưa chắc đúng 30%. Group có số cửa sổ khác nhau cũng làm tỷ lệ và phân bố lớp lệch.</p>
+<h3>9.3. Split định sẵn và dữ liệu tổng hợp</h3>
+<p>Với <code>data.split=predefined</code>, train đọc thẳng các thư mục <code>train/val/test</code>, không tự chia lại. Trách nhiệm bảo đảm không trùng nguồn giữa các tập lúc này thuộc về dữ liệu/CSV đã chuẩn bị.</p>
+<p><code>subsample_per_class()</code> chọn tối đa một số mẫu mỗi lớp bằng seed. Trong <code>train.py</code>, dữ liệu từ <code>synthetic_dir</code> được thêm vào <strong>train</strong>; test vẫn là dữ liệu thật. <code>real_train=false</code> thay train bằng dữ liệu tổng hợp đã chọn khi có <code>synthetic_dir</code>.</p>
+<p><a id="s10"></a></p>
+<h2>10. Các mô hình — <code>falldet/models.py</code></h2>
+<h3>10.1. RNN, LSTM, GRU và BiGRU</h3>
+<p><code>RecurrentClassifier</code> dùng chung một lớp bao cho ba cell PyTorch: <code>nn.RNN</code>, <code>nn.LSTM</code>, <code>nn.GRU</code>. Luồng mặc định:</p>
+<pre><code class="language-text">(B,T,F) -&gt; mạng hồi tiếp -&gt; trạng thái tại bước cuối
+        -&gt; dropout -&gt; lớp Linear -&gt; (B,C) logits
+</code></pre>
+<p>RNN truyền trạng thái đơn giản qua thời gian. LSTM thêm trạng thái nhớ và các cổng điều khiển. GRU dùng cơ chế cổng gọn hơn. Mã cho phép thay <code>hidden</code>, số tầng <code>layers</code> và bật <code>bidirectional</code>.</p>
+<p>Khi hai chiều, mô hình ghép đầu ra cuối của chiều thuận với đầu ra đầu chuỗi của chiều ngược. Hai chiều cùng xem <strong>cửa sổ đã quan sát</strong>, không đồng nghĩa hệ thống biết khung tương lai ngoài cửa sổ hiện tại.</p>
+<h3>10.2. Stacked LSTM</h3>
+<p><code>PoseLSTM</code> xếp các LSTM có số nút mặc định <code>32 → 64 → 32</code>, có dropout giữa các tầng. Lấy biểu diễn ở bước cuối rồi qua các lớp fully connected <code>128 → 64 → 32 → 16 → số lớp</code>, với ReLU và dropout.</p>
+<h3>10.3. Transformer</h3>
+<p><code>PoseTransformer</code> thực hiện:</p>
+<ol>
+<li>Chiếu vector khớp từng khung sang không gian <code>d_model=64</code>.</li>
+<li>Thêm một token đại diện toàn chuỗi và embedding vị trí học được.</li>
+<li>Qua bốn Transformer encoder mặc định, một attention head, chiều feed-forward 256.</li>
+<li>Chuẩn hóa token đại diện và đưa qua MLP để phân loại.</li>
+</ol>
+<p>Độ dài chuỗi phải phù hợp số embedding vị trí của mô hình được dựng. Pipeline giải quyết bằng cách tiền xử lý về <code>seq_len</code> cố định.</p>
+<h3>10.4. TCN</h3>
+<p><code>TemporalCNN</code> đổi dữ liệu thành <code>(B,F,T)</code>, chạy các convolution 1D theo thời gian. Mặc định có ba tầng, 64 kênh, kernel 5, dilation tăng <code>1,2,4</code>; mỗi khối có BatchNorm, ReLU và dropout. Cuối cùng ghép trung bình và cực đại theo thời gian rồi qua Linear.</p>
+<h3>10.5. Tạo mô hình và checkpoint</h3>
+<p><code>build_model()</code> chọn kiến trúc theo tên; tên không hỗ trợ sẽ báo lỗi. <code>count_parameters()</code> đếm tham số được học.</p>
+<p>Các mạng trả <strong>logits</strong>, chưa softmax bên trong <code>forward()</code>. <code>CrossEntropyLoss</code> dùng logits lúc train; <code>predict()</code> và demo mới áp dụng softmax khi cần xác suất.</p>
+<p>Checkpoint lưu trọng số và metadata: tên/siêu tham số mô hình, số đầu vào, tên lớp và cấu hình tiền xử lý. <code>load_checkpoint()</code> dùng metadata dựng đúng mạng trước khi nạp trọng số. Checkpoint chưa chứa trạng thái Adam hoặc vị trí đang train, nên hiện chưa có chức năng tiếp tục đầy đủ một phiên huấn luyện bị ngắt.</p>
+<p><a id="s11"></a></p>
+<h2>11. Cấu hình, huấn luyện và lưu kết quả</h2>
+<h3>11.1. Đọc cấu hình — <code>falldet/config.py</code></h3>
+<p><code>load_config()</code> đọc YAML bằng <code>safe_load</code>. Các tham số dạng <code>khóa.con=giá_trị</code> được phân tích tiếp bằng YAML và gộp vào cây cấu hình. Vì vậy <code>true</code>, <code>null</code>, số và danh sách không chỉ là chuỗi ký tự.</p>
+<p>Ví dụ:</p>
+<pre><code class="language-powershell">python -m falldet.train --out runs/gru128 model.name=gru model.gru.hidden=128 train.lr=0.001
+</code></pre>
+<p>Lệnh trên dùng YAML mặc định rồi đổi ba khóa. Mã chưa có schema kiểm tra toàn diện tên khóa, miền giá trị hoặc sự tương thích giữa các lựa chọn; gõ sai có thể tạo khóa mới hoặc chỉ lỗi khi thực sự chạy đến phần sử dụng.</p>
+<h3>11.2. Hai cấu hình có sẵn</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Thuộc tính</th>
+<th><code>default.yaml</code></th>
+<th><code>juraev2022.yaml</code></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lớp</td>
+<td><code>fall</code>, <code>no_fall</code></td>
+<td><code>falling_down</code>, <code>standing_up</code>, <code>lying_down</code>, <code>walking</code></td>
+</tr>
+<tr>
+<td>Cách đọc dữ liệu</td>
+<td>Tự chia ngẫu nhiên theo group</td>
+<td>Split định sẵn</td>
+</tr>
+<tr>
+<td>Chuỗi/khớp</td>
+<td>100 khung, BODY15</td>
+<td>25 khung, COCO17</td>
+</tr>
+<tr>
+<td>Confidence làm đầu vào</td>
+<td>Bỏ</td>
+<td>Giữ</td>
+</tr>
+<tr>
+<td>Chuẩn hóa</td>
+<td>RP</td>
+<td>Min-max</td>
+</tr>
+<tr>
+<td>Nội suy</td>
+<td>Tắt</td>
+<td>Tắt</td>
+</tr>
+<tr>
+<td>Mô hình mặc định</td>
+<td>LSTM-512</td>
+<td>Transformer</td>
+</tr>
+<tr>
+<td>Epoch</td>
+<td>500</td>
+<td>200</td>
+</tr>
+<tr>
+<td>Batch</td>
+<td>Toàn bộ train</td>
+<td>128</td>
+</tr>
+<tr>
+<td>Learning rate</td>
+<td>0.01</td>
+<td>0.001</td>
+</tr>
+<tr>
+<td>Validation</td>
+<td>Không có mặc định</td>
+<td>Có khi dùng chế độ random; predefined đọc thư mục val</td>
+</tr>
+<tr>
+<td>Tăng cường</td>
+<td>Tắt</td>
+<td>Lật 0.5, crop tối thiểu 0.8, nhiễu 0.01</td>
+</tr>
+<tr>
+<td>Trọng số lớp</td>
+<td>Tắt</td>
+<td>Bật</td>
+</tr>
+</tbody></table></div>
+<h3>11.3. <code>run_training()</code> — <code>falldet/train.py</code></h3>
+<p>Trình tự xử lý:</p>
+<ol>
+<li>Tạo thư mục run, đọc danh sách lớp và gộp mặc định tiền xử lý.</li>
+<li>Đặt seed PyTorch; chia dữ liệu hoặc nhận splits từ caller như kiểm định chéo.</li>
+<li>Thêm dữ liệu tổng hợp vào train nếu được cấu hình.</li>
+<li>Ghi <code>split.json</code> và <code>config.yaml</code>.</li>
+<li>Tạo dataset và DataLoader; chỉ train bật augmentation và shuffle.</li>
+<li>Suy ra số chiều đầu vào từ một mẫu train đã tiền xử lý, dựng mạng tương ứng.</li>
+<li>Chọn thiết bị: <code>auto</code> ưu tiên CUDA, sau đó MPS, sau đó CPU.</li>
+<li>Tạo CrossEntropyLoss, tùy chọn trọng số lớp, và optimizer Adam.</li>
+<li>Lặp theo epoch và batch: forward, loss, xóa gradient cũ, backward, clipping nếu có, cập nhật Adam.</li>
+<li>Ghi loss và train accuracy. Nếu có validation, dự đoán validation và ghi accuracy/F1.</li>
+<li>Lưu checkpoint theo quy tắc chọn bên dưới; sau cùng lưu <code>last.pt</code>.</li>
+<li>Nếu có test, nạp <code>best.pt</code>, dự đoán test một lượt và ghi <code>metrics.json</code>.</li>
+</ol>
+<p>Trọng số lớp được tính gần dạng <code>tổng_số_mẫu / (số_lớp × số_mẫu_của_lớp)</code>. Lớp ít được phạt cao hơn khi đoán sai. Gradient clipping mặc định chặn chuẩn gradient ở 1.0 để giảm cập nhật quá lớn.</p>
+<h3>11.4. <code>best.pt</code> thực sự có ý nghĩa gì?</h3>
+<ul>
+<li>Có validation: chọn epoch có <strong>weighted F1 validation cao nhất</strong>.</li>
+<li>Không có validation: dùng số epoch làm điểm chọn, nên cứ đến epoch mới thì cập nhật <code>best.pt</code>. Kết thúc, nó là mô hình epoch cuối.</li>
+</ul>
+<p>Do đó cấu hình chính mặc định không chọn checkpoint dựa trên test và cũng không tìm epoch có loss thấp nhất. Nó đánh giá epoch cuối, phù hợp chủ đích trong mã.</p>
+<h3>11.5. Một run tạo ra những gì?</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yaml</code></td>
+<td>Cấu hình của lệnh chạy sau các ghi đè</td>
+</tr>
+<tr>
+<td><code>split.json</code></td>
+<td>Danh sách đường dẫn/nhãn/group của train, val, test</td>
+</tr>
+<tr>
+<td><code>best.pt</code></td>
+<td>Checkpoint được chọn theo validation hoặc epoch cuối</td>
+</tr>
+<tr>
+<td><code>last.pt</code></td>
+<td>Trạng thái mô hình cuối vòng train</td>
+</tr>
+<tr>
+<td><code>metrics.json</code></td>
+<td>Lịch sử theo epoch và chỉ số test nếu có</td>
+</tr>
+</tbody></table></div>
+<p>Log <code>.log</code> được các shell script chuyển hướng từ stdout/stderr; lệnh train chạy riêng không tự tạo log văn bản này. Đường dẫn mẫu trong <code>split.json</code> có thể cần điều chỉnh khi chuyển dữ liệu sang máy khác.</p>
+<p><a id="s12"></a></p>
+<h2>12. Đánh giá và kiểm định chéo</h2>
+<h3>12.1. Chỉ số phân loại — <code>falldet/metrics.py</code></h3>
+<p><code>classification_metrics()</code> tạo accuracy, weighted precision/recall/F1, chỉ số từng lớp và confusion matrix. Hàng của confusion matrix là nhãn thật, cột là nhãn dự đoán.</p>
+<p>Khi có lớp <code>fall</code> hoặc <code>falling_down</code>, module gom các lớp còn lại thành phía không ngã để tính:</p>
+<pre><code class="language-text">Sensitivity = TP / (TP + FN)     tỷ lệ mẫu ngã được phát hiện
+Specificity = TN / (TN + FP)     tỷ lệ mẫu không ngã được nhận đúng
+Accuracy    = (TP + TN) / tổng số mẫu
+Balanced accuracy = (Sensitivity + Specificity) / 2
+</code></pre>
+<p>Balanced accuracy được tính khi tổng hợp/báo cáo, chưa nằm trong dict gốc trả về từ <code>classification_metrics()</code>.</p>
+<p>Ví dụ có 90 mẫu không ngã và 10 mẫu ngã, mô hình luôn đoán không ngã vẫn đạt accuracy 90% nhưng sensitivity 0%, balanced accuracy 50%. Vì vậy chỉ đọc accuracy sẽ bỏ qua khả năng bỏ sót ngã.</p>
+<p>Nếu tập không có mẫu ở một phía, công thức trong mã chặn mẫu số bằng 1 và trả 0 cho chỉ số đó; không nên diễn giải số này như một ước lượng có đủ mẫu. Trong bài toán bốn lớp, F1 tổng là weighted F1 của cả bốn hành động, không phải F1 riêng của ngã.</p>
+<h3>12.2. Đánh giá checkpoint — <code>falldet/evaluate.py</code></h3>
+<p>Module nạp checkpoint và metadata, tạo dataset với đúng tiền xử lý đã lưu rồi dự đoán:</p>
+<ul>
+<li>Không có <code>--pose-dir</code>: đọc tập test trong <code>split.json</code> của run.</li>
+<li>Có <code>--pose-dir</code>: quét tất cả mẫu dưới một hoặc nhiều thư mục được truyền, dùng chúng làm tập đánh giá ngoài.</li>
+</ul>
+<p><code>--json</code> ghi thêm file kết quả gồm run, thư mục pose và dict test. Lệnh không huấn luyện hoặc tinh chỉnh mô hình trên tập ngoài.</p>
+<h3>12.3. Kiểm định chéo — <code>falldet/cv.py</code></h3>
+<p>Mặc định có năm fold. Mỗi fold giữ một phần dữ liệu làm test, bốn phần còn lại làm train; nếu có <code>val_size</code>, validation được tách tiếp từ train. Khi chia theo group, các cửa sổ cùng nguồn không bị rải qua train/test của một fold.</p>
+<p><code>data.train_balance=true</code> chỉ lấy cân bằng <strong>phần train của fold</strong>, còn test giữ mọi mẫu. Cách này giúp so sánh train cân bằng với train toàn bộ trên cùng tập đánh giá.</p>
+<p>Mỗi fold gọi lại <code>run_training()</code> và tạo thư mục riêng. Kết thúc, <code>pooled_metrics()</code> cộng các confusion matrix rồi dựng lại chỉ số trên toàn bộ dự đoán test đã gom. Bên cạnh đó có trung bình và độ lệch chuẩn chỉ số giữa các fold.</p>
+<p>Đầu ra <code>cv.json</code> chứa pooled metrics, danh sách fold, thống kê fold, số mẫu, số fold, số lần lặp và cờ chia theo video. <code>--repeats</code> lặp lại với seed tăng dần; mỗi mẫu được test một lần trong mỗi vòng lặp.</p>
+<p><strong>Cách đọc cột “Accuracy ± SD” trong báo cáo cũ:</strong> giá trị accuracy ở một số bảng lấy từ pooled predictions, còn SD lấy giữa các fold. Pooled accuracy không nhất thiết bằng trung bình accuracy của các fold có kích thước khác nhau. SD này cũng không phải khoảng tin cậy của hiệu năng triển khai.</p>
+<h3>12.4. Đo chất lượng pose</h3>
+<p><code>pose_quality()</code> trong <code>metrics.py</code> tính:</p>
+<ul>
+<li><strong>ACV:</strong> confidence trung bình trên các khớp và khung.</li>
+<li><strong>AMV:</strong> phần trăm khớp có confidence dưới ngưỡng, trung bình theo khung.</li>
+</ul>
+<p><code>falldet/pose_quality.py</code> quét đệ quy <code>.npz</code>, tính hai chỉ số cho mỗi clip rồi in mean/median giữa các clip. Các clip được lấy trung bình với trọng số bằng nhau, không phải luôn cân theo số khung. Đây là chỉ số confidence/thiếu khớp, không phải sai số tọa độ so với ground truth.</p>
+<h3>12.5. Gom kết quả — <code>falldet/summarize.py</code></h3>
+<p><code>collect()</code> duyệt thư mục con của một thư mục run. Nếu có <code>cv.json</code> thì ưu tiên đọc pooled metrics; nếu không thì đọc <code>metrics.json</code>. Nó ghép chỉ số với cấu hình mô hình, chuẩn hóa, hidden và learning rate rồi in bảng Markdown.</p>
+<p><code>--csv</code> xuất bảng ra CSV. Chỉ số trong CSV giữ tỷ lệ 0–1; bảng Markdown nhân 100 cho các cột phần trăm. Có cột balanced accuracy và SD accuracy để so sánh các run thuận tiện hơn.</p>
+<p><a id="s13"></a></p>
+<h2>13. Demo video/webcam — <code>falldet/demo.py</code></h2>
+<h3>13.1. Đầu vào</h3>
+<p>Lệnh cần thư mục run chứa checkpoint và một nguồn video. Chuỗi nguồn toàn chữ số được xem là chỉ số camera, ví dụ <code>0</code>; còn lại là đường dẫn/nguồn mà OpenCV mở được.</p>
+<pre><code class="language-powershell">python -m falldet.demo --run runs/gru128 --source 0
+python -m falldet.demo --run runs/gru128 --source video.mp4 --save out.mp4
+</code></pre>
+<h3>13.2. Xử lý từng khung</h3>
+<ol>
+<li>Nạp bộ phân loại, các lớp và cấu hình tiền xử lý từ checkpoint.</li>
+<li>Tạo YOLO Pose riêng để trích pose trực tiếp; trọng số mặc định là <code>yolo11m-pose.pt</code>.</li>
+<li>Đọc khung từ nguồn, lấy pose một người và thêm vào <code>deque</code>.</li>
+<li>Mặc định deque chứa tối đa <code>seq_len</code> khung; nếu có <code>--window-sec</code> thì kích thước tính theo fps nguồn.</li>
+<li>Mỗi <code>--stride</code> khung, nếu đã có ít nhất nửa cửa sổ, gọi <code>prepare_sequence()</code> và mạng.</li>
+<li>Softmax logits thành xác suất, lấy nhãn xác suất cao nhất để hiển thị và kiểm tra xác suất lớp ngã để cảnh báo.</li>
+<li>Vẽ khớp, cạnh khung xương, tên lớp và xác suất. Khi cảnh báo đang hiệu lực, vẽ viền đỏ và dòng <code>FALL DETECTED</code>.</li>
+</ol>
+<p><strong>Khác biệt cần nhớ:</strong> demo bắt đầu dự đoán khi cửa sổ mới đủ một nửa, không chờ đủ 100 khung mặc định. Chuỗi ban đầu ngắn được lấy mẫu lại thành 100. Ngoài ra, 100 khung ở nguồn 60 fps bao phủ thời lượng ngắn hơn 100 khung ở 30 fps; <code>--window-sec</code> giúp chủ động xác định thời lượng.</p>
+<h3>13.3. Quy tắc phát cảnh báo</h3>
+<p>Mặc định <code>fall-thr=0.7</code>, <code>consecutive=2</code>, <code>stride=5</code>, <code>hold-sec=3</code>:</p>
+<pre><code class="language-text">p(fall) &gt;= 0.7 ở lần dự đoán này -&gt; tăng bộ đếm streak
+p(fall) &lt; 0.7                  -&gt; streak = 0
+streak đạt 2                   -&gt; in thông báo và bật cảnh báo
+streak tiếp tục &gt;= 2           -&gt; tiếp tục gia hạn thời điểm tắt cảnh báo
+</code></pre>
+<p>Thời gian giữ cảnh báo tính theo vị trí khung/fps trong video, không theo thời gian thực mà CPU/GPU đã chạy. FPS xử lý thực tế được in cuối chương trình. Hai lần liên tiếp là hai <strong>lần dự đoán</strong>, không phải hai khung video kế tiếp.</p>
+<p><code>--save</code> lưu video MP4 có chú thích; <code>--no-show</code> bỏ cửa sổ hiển thị. Phím <code>q</code> hoặc Esc dừng khi đang mở cửa sổ.</p>
+<p>Hiện chưa có tệp sự kiện có cấu trúc, cảnh báo âm thanh, SMS/email, xác nhận từ người dùng hoặc quản lý nhiều người. Không có nhánh riêng ngừng phân loại khi cả cửa sổ mất người; pose 0 vẫn có thể được đưa vào mạng.</p>
+<p><a id="s14"></a></p>
+<h2>14. Script thí nghiệm, sinh báo cáo và notebook</h2>
+<h3>14.1. <code>scripts/lin2021_experiments.sh</code></h3>
+<p>Quét ba mô hình RNN/LSTM/GRU qua bốn cách tiền xử lý; hidden 64/128/256/512/1024; learning rate 0.1/0.01/0.001; và một cách chia theo cửa sổ để so sánh.</p>
+<p>Các cấu hình trùng mặc định như <code>hidden_512_*</code> và <code>lr_0.01_*</code> được tạo symbolic link đến <code>norm_rp_*</code>. Vì vậy có <strong>39 tên cấu hình kết quả nhưng 33 lượt train riêng biệt</strong>, nếu chạy từ đầu và không có lỗi. Run đã có <code>metrics.json</code> được bỏ qua.</p>
+<p>Một điểm ảnh hưởng cách diễn giải: nhánh <code>none</code> còn đổi sang COCO17, trong khi các nhánh chuẩn hóa khác dùng BODY15. So sánh này đồng thời đổi cả chuẩn hóa và bộ khớp/số chiều, chưa phải thí nghiệm chỉ thay đúng một yếu tố chuẩn hóa.</p>
+<h3>14.2. <code>scripts/normalization_seeds.sh</code></h3>
+<p>Lặp lại so sánh chuẩn hóa với hidden 128, learning rate 0.001, 200 epoch và các seed 1/2/3 mặc định. Tổng mặc định là 3 seed × 3 mô hình × 4 cách = 36 lượt train. Seed thay cả chia dữ liệu và khởi tạo, nên độ lệch phản ánh tổng hợp hai nguồn dao động này.</p>
+<h3>14.3. <code>scripts/improve_experiments.sh</code></h3>
+<p>Điều phối kiểm định chéo theo <code>STAGE</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stage có trong mã</th>
+<th>Thí nghiệm</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>A</code></td>
+<td>Tập cân bằng: GRU-128 mốc, thêm chuyển động, validation, LSTM-128, BiGRU và TCN</td>
+</tr>
+<tr>
+<td><code>B</code></td>
+<td>Mọi cửa sổ: stride 10/5, minibatch, trọng số lớp, chuyển động hoặc nhiễu</td>
+</tr>
+<tr>
+<td><code>C</code></td>
+<td>Cùng tập test toàn bộ: train cân bằng hoặc mọi mẫu, full batch, thêm chuyển động</td>
+</tr>
+<tr>
+<td><code>D</code></td>
+<td>Kết hợp cải tiến: chuyển động + stride dày hơn/nhiễu/BiGRU</td>
+</tr>
+<tr>
+<td><code>H</code></td>
+<td>Lặp một số thí nghiệm trên pose YOLO11m từ ảnh 640×480</td>
+</tr>
+<tr>
+<td><code>P</code></td>
+<td>Cấu hình bài báo LSTM-512, chia theo video và cửa sổ</td>
+</tr>
+</tbody></table></div>
+<p>Run có <code>cv.json</code> được bỏ qua; log nằm trong từng thư mục run. Script không tự tạo mọi thư mục dữ liệu mà các stage trỏ đến. Cần chuẩn bị pose tương ứng trước.</p>
+<p>Trong phiên bản hiện tại <strong>chưa có stage E/G/I</strong> và stage H chỉ có H1–H6. Báo cáo cũ vẫn chứa E1/E2, G1/G2, H7/H8 và I1–I3. Có thể các run đó được chạy riêng trước đây, nhưng không có đủ lệnh tương ứng trong script hiện tại để tái hiện nguyên bộ chỉ bằng chọn stage.</p>
+<h3>14.4. <code>scripts/generalization.sh</code></h3>
+<p>Script trích pose camera trần URFD và GMDCSA24, huấn luyện trên toàn bộ dữ liệu URFD camera ngang rồi đánh giá sang hai đích. Mã hiện chạy ba biến thể <code>paper</code>, <code>base</code>, <code>motion</code>.</p>
+<p>Các CSV như <code>full_videos_cam1.csv</code>, <code>gmdcsa24_binary.csv</code> phải tồn tại từ trước. Báo cáo và script sinh báo cáo có thêm mô hình <code>best</code>, nhưng shell script chưa có lệnh train/evaluate biến thể đó.</p>
+<p>Camera trần quay cùng các cú ngã với camera ngang, nên đây là phép thử đổi góc nhìn trên sự kiện liên quan. GMDCSA24 là phép thử sang bộ dữ liệu khác. Hai loại kiểm tra trả lời hai câu hỏi khác nhau.</p>
+<h3>14.5. <code>scripts/omnifall_pipeline.sh</code></h3>
+<p>Pipeline năm bước:</p>
+<ol>
+<li>Gọi công cụ OmniFall chuẩn bị video cho các bộ được chọn.</li>
+<li>Tạo CSV cho dữ liệu thật, tổng hợp và OOPS theo các cờ bật/tắt.</li>
+<li>Trích pose, sau đó in ACV/AMV.</li>
+<li>Với mỗi mô hình, train ba thiết lập: dữ liệu thật; thật + tổng hợp; chỉ tổng hợp với test thật.</li>
+<li>Đánh giá các run trên OOPS nếu bật.</li>
+</ol>
+<p>Mặc định chọn <code>le2i caucafall GMDCSA24 up_fall</code>, mô hình LSTM/GRU, binary, cửa sổ 3,333 giây, YOLO11m và GPU <code>0</code>. Biến môi trường cho phép đổi các lựa chọn; <code>SKIP_SYN</code>/<code>SKIP_OOPS</code> bỏ các nhánh tốn thời gian. Script còn lấy đường dẫn ffmpeg từ imageio-ffmpeg và truyền cho OmniFall.</p>
+<p>Vòng đánh giá cuối duyệt <code>runs/of_*</code>, nên khi thư mục có run cũ với hệ lớp khác, cần chú ý run nào đang được đánh giá. <code>LABEL_MAP</code> phải phù hợp danh sách lớp trong <code>CONFIG</code>.</p>
+<h3>14.6. <code>scripts/make_colab_bundle.sh</code></h3>
+<p>Gom mã, cấu hình, script, test, notebook và pose nếu có thành <code>falldet_colab.zip</code>. <code>WITH_VIDEOS=1</code> thêm video URFD và <code>segments.csv</code> để có thể trích pose lại trên GPU Colab. Bundle loại cache Python.</p>
+<h3>14.7. <code>notebooks/colab_train.ipynb</code></h3>
+<p>Notebook có 11 ô, trong đó 7 ô code và 4 ô Markdown. Nó:</p>
+<ol>
+<li>Hướng dẫn bật GPU và chuẩn bị ZIP trên Google Drive.</li>
+<li>Kiểm tra GPU bằng <code>nvidia-smi</code>.</li>
+<li>Mount Drive, đặt đường dẫn ZIP, thư mục làm việc và thư mục lưu run.</li>
+<li>Giải nén vào <code>/content/falldet</code>, cài package.</li>
+<li>Nếu có video, tùy chọn trích pose bằng YOLO11m vào <code>data/poses/urfd_m</code>.</li>
+<li>Train LSTM/GRU/RNN và một LSTM chia theo cửa sổ.</li>
+<li>Tổng hợp kết quả và tùy chọn chạy cả bộ quét cấu hình.</li>
+</ol>
+<p>Run lưu trên Drive để còn sau khi Colab ngắt phiên. Tuy nhiên, các lệnh train chính vẫn dùng thư mục pose mặc định <code>data/poses/urfd</code>. Trích pose mới vào <code>urfd_m</code> chưa tự làm các lệnh sau chuyển sang dữ liệu mới; cần ghi đè <code>data.real_dir</code> hoặc đổi biến phù hợp.</p>
+<p>Notebook dùng lệnh IPython và shell Linux, không chạy nguyên xi như file Python thông thường trên PowerShell.</p>
+<h3>14.8. <code>scripts/make_report.py</code></h3>
+<p>Script đọc các nhóm kết quả <code>runs/urfd</code>, <code>runs/lin2021</code>, <code>runs/norm_seeds</code>, <code>runs/improve</code> và JSON trong <code>runs/generalization</code>. Nó tính bảng/so sánh, vẽ năm hình bằng Matplotlib rồi ghi lại <code>BAO_CAO.md</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Hình</th>
+<th>Nội dung</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hinh1_cach_chia.png</code></td>
+<td>Accuracy khi chia theo video so với theo cửa sổ</td>
+</tr>
+<tr>
+<td><code>hinh2_so_nut_an.png</code></td>
+<td>Ảnh hưởng số nút ẩn</td>
+</tr>
+<tr>
+<td><code>hinh3_chuan_hoa.png</code></td>
+<td>Chuẩn hóa qua nhiều seed</td>
+</tr>
+<tr>
+<td><code>hinh4_cai_tien.png</code></td>
+<td>Sensitivity, specificity và balanced accuracy của các cải tiến</td>
+</tr>
+<tr>
+<td><code>hinh5_tong_quat_hoa.png</code></td>
+<td>Kết quả URFD, GMDCSA24 và camera trần</td>
+</tr>
+</tbody></table></div>
+<p>Số liệu mô hình lấy từ kết quả run; mốc số liệu bài báo được khai báo trong các bảng hằng số. Một số nhận xét trong nội dung báo cáo là câu viết sẵn, không phải toàn bộ đều được suy luận động từ dữ liệu. Script cũng giả định nhiều run bắt buộc tồn tại và truy cập trực tiếp chúng; với bản dự án hiện tại không có <code>runs/</code>, chưa thể sinh lại báo cáo đầy đủ.</p>
+<p><a id="s15"></a></p>
+<h2>15. Báo cáo cũ đang cho thấy điều gì?</h2>
+<p><strong>Nguồn của toàn bộ số liệu trong mục này là <code>BAO_CAO.md</code> có sẵn. Chưa có <code>runs/</code>, metrics gốc hoặc checkpoint tại máy này để xác minh lại bằng thực thi.</strong> Các phần mô tả dataset bên ngoài trong báo cáo cũ cũng chưa được kiểm tra trực tuyến trong lần đọc mã này.</p>
+<h3>15.1. Ba nhóm kết quả cần tách riêng</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Nhóm</th>
+<th>Thiết lập</th>
+<th>Ví dụ kết quả được ghi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Một lần chia</td>
+<td>132 cửa sổ cân bằng, test 27 mẫu</td>
+<td>LSTM-512 500 epoch: accuracy 88,9%; chia theo cửa sổ: 96,3%</td>
+</tr>
+<tr>
+<td>Kiểm định chéo theo video</td>
+<td>Mọi mẫu được test qua năm fold</td>
+<td>GRU-128 trên tập cân bằng: balanced accuracy 90,9%</td>
+</tr>
+<tr>
+<td>Cải tiến với nhiều cửa sổ/pose tốt hơn</td>
+<td>Giữ các cửa sổ không ngã, thêm chuyển động/nhiễu</td>
+<td>D2: 92,4%; H5: 94,1% balanced accuracy theo video</td>
+</tr>
+</tbody></table></div>
+<p>Con số 96,3% trên 27 mẫu không cho cùng mức bằng chứng với 94,1% qua kiểm định chéo theo video. Khác tập dữ liệu và cách chia thì không nên xếp chung thành một bảng “mô hình tốt nhất” mà bỏ điều kiện đánh giá.</p>
+<h3>15.2. Một số mốc đại diện</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Run</th>
+<th>Điều kiện được mô tả trong báo cáo cũ</th>
+<th align="right">Balanced accuracy</th>
+<th align="right">Sensitivity</th>
+<th align="right">Specificity</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>P1</td>
+<td>LSTM-512, 132 cửa sổ cân bằng, chia theo video</td>
+<td align="right">77,3%</td>
+<td align="right">74,2%</td>
+<td align="right">80,3%</td>
+</tr>
+<tr>
+<td>A1</td>
+<td>GRU-128, cùng thiết lập dữ liệu cân bằng</td>
+<td align="right">90,9%</td>
+<td align="right">86,4%</td>
+<td align="right">95,5%</td>
+</tr>
+<tr>
+<td>B1</td>
+<td>GRU-128, 610 cửa sổ, chia theo video</td>
+<td align="right">85,0%</td>
+<td align="right">83,3%</td>
+<td align="right">86,8%</td>
+</tr>
+<tr>
+<td>B2</td>
+<td>B1 + đặc trưng chuyển động</td>
+<td align="right">90,4%</td>
+<td align="right">83,3%</td>
+<td align="right">97,4%</td>
+</tr>
+<tr>
+<td>D2</td>
+<td>B2 + tăng cường dữ liệu</td>
+<td align="right">92,4%</td>
+<td align="right">87,9%</td>
+<td align="right">96,9%</td>
+</tr>
+<tr>
+<td>H5</td>
+<td>Pose YOLO11m từ 640×480, chuyển động + tăng cường, 610 cửa sổ, theo video</td>
+<td align="right">94,1%</td>
+<td align="right">92,4%</td>
+<td align="right">95,8%</td>
+</tr>
+<tr>
+<td>I3</td>
+<td>Hai camera, stride 5, 424 cửa sổ cân bằng, chia theo cửa sổ</td>
+<td align="right">95,0%</td>
+<td align="right">94,3%</td>
+<td align="right">95,8%</td>
+</tr>
+</tbody></table></div>
+<p>H5 và I3 dùng điều kiện khác nhau. Không thể lấy 95,0% của I3 làm kết quả mặc định cho video hoàn toàn mới.</p>
+<p>Trong một bảng tổng quát hóa, GRU-128 + chuyển động được ghi balanced accuracy 81,9% trên GMDCSA24 và sensitivity 62,1% ở camera trần. Điều đó cho thấy hiệu năng ở dữ liệu/góc nhìn khác giảm đáng kể so với tập nguồn. Cần tránh coi các tỷ lệ trên cửa sổ như tỷ lệ phát hiện sự kiện ngã độc lập ngoài thực tế.</p>
+<h3>15.3. Ý nghĩa về phương pháp</h3>
+<ul>
+<li>Mô hình nhỏ có thể phù hợp hơn khi dữ liệu ít; cấu hình tốt nhất của bài báo không tự động là cấu hình tốt nhất trên pose/dataset mới.</li>
+<li>RP giảm vị trí tuyệt đối nhưng có thể bỏ tín hiệu rơi xuống; đặc trưng chuyển động đưa lại thông tin này.</li>
+<li>Tăng số cửa sổ chồng nhau chưa tạo ra thêm người hoặc thêm cú ngã độc lập.</li>
+<li>Tập test cân bằng dễ che bớt ảnh hưởng báo nhầm khi phần lớn thời gian ngoài thực tế là không ngã.</li>
+<li>Kết quả bài báo 98,2% đến từ thiết lập gốc khác, gồm cả FDD. Chưa đủ cơ sở xem mọi chênh lệch với dự án là do riêng kiến trúc mạng.</li>
+</ul>
+<p><a id="s16"></a></p>
+<h2>16. Bộ kiểm thử và trạng thái kiểm tra hiện tại</h2>
+<h3>16.1. <code>tests/test_pipeline.py</code> kiểm tra những gì?</h3>
+<p>Bộ test tự tạo pose/video/nhãn giả, tránh cần dữ liệu thật hoặc tải YOLO để kiểm tra pipeline:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Nhóm test</th>
+<th>Xử lý được kiểm tra</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kiến trúc</td>
+<td>Kích thước đầu ra và số tham số gần mốc dự kiến</td>
+</tr>
+<tr>
+<td>Chuẩn hóa/lật</td>
+<td>Giá trị min-max, giữ khớp thiếu và lật hai lần trở về ban đầu</td>
+</tr>
+<tr>
+<td>BODY15/RP</td>
+<td>Dựng cổ/hông, dời tâm, giữ chênh lệch tọa độ đúng tỷ lệ</td>
+</tr>
+<tr>
+<td>Nội suy</td>
+<td>Lấp khoảng khớp mất, bỏ khớp thiếu quá nhiều</td>
+</tr>
+<tr>
+<td>Tiền xử lý</td>
+<td>Hình dạng tensor cho hai cấu hình, augmentation và chuỗi rỗng</td>
+</tr>
+<tr>
+<td>Chỉ số</td>
+<td>Sensitivity, specificity, ACV và AMV</td>
+</tr>
+<tr>
+<td>URFD</td>
+<td>Quy tắc nhãn, cửa sổ video ngắn, cân bằng lớp</td>
+</tr>
+<tr>
+<td>Chọn người</td>
+<td>Ưu tiên track cũ theo IoU</td>
+</tr>
+<tr>
+<td>AlphaPose</td>
+<td>Đọc JSON và điền khung thiếu</td>
+</tr>
+<tr>
+<td>Chia dữ liệu</td>
+<td>Group không trùng train/val/test</td>
+</tr>
+<tr>
+<td>Train đầu cuối</td>
+<td>RNN/LSTM/GRU và Transformer/stacked LSTM học trên dữ liệu giả, lưu và nạp checkpoint</td>
+</tr>
+<tr>
+<td>OmniFall</td>
+<td>Tạo cửa sổ, đọc annotation cache, ánh xạ nhãn và lọc tuổi</td>
+</tr>
+<tr>
+<td>Trích pose</td>
+<td>Dùng video/AlphaPose giả, frame-step và split định sẵn</td>
+</tr>
+</tbody></table></div>
+<p>Test dùng dữ liệu giả để xác nhận hành vi kỹ thuật, không xác nhận độ chính xác trên người thật. Test trích pose cố ý tạo các đoạn chồng nhau giữa split để kiểm tra đọc split; nó không chứng minh mọi CSV định sẵn bên ngoài đều không rò rỉ.</p>
+<p>Chưa thấy test trực tiếp cho vòng cảnh báo webcam, forward TCN/BiGRU, các đặc trưng chuyển động riêng lẻ, kiểm định chéo, các shell script hoặc sinh báo cáo đầy đủ.</p>
+<h3>16.2. Những kiểm tra đã làm trong lần đọc này</h3>
+<ul>
+<li>Đọc toàn bộ module Python, YAML, shell script, test, các ô notebook, README và báo cáo cũ; đọc nội dung bài báo PDF và xem năm hình kết quả.</li>
+<li>Phân tích cú pháp bằng <code>ast.parse</code> thành công cho <strong>19 file Python</strong>: 17 file package, một script Python và một file test.</li>
+<li>Đọc JSON notebook thành công: <strong>11 ô</strong>, gồm 7 code và 4 Markdown.</li>
+<li>Kiểm tra thư mục dữ liệu/checkpoint và các thư viện có sẵn trong Python hiện hành.</li>
+</ul>
+<p><strong>Chưa chạy pytest, YOLO, train hoặc demo.</strong> Python mặc định đang là 3.14 và không có các dependency dự án như torch, NumPy, scikit-learn, OpenCV, PyYAML, pytest. Runtime tài liệu đi kèm có một số thư viện phục vụ đọc PDF nhưng cũng không có đủ môi trường train. Kiểm tra cú pháp thành công không thay thế cho việc chạy bộ test.</p>
+<p><a id="s17"></a></p>
+<h2>17. Những điểm cần hiểu đúng và phần còn thiếu</h2>
+<h3>17.1. Các điểm chưa đồng bộ ảnh hưởng tái hiện</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Điểm quan sát trực tiếp</th>
+<th>Ảnh hưởng</th>
+<th>Hướng xử lý khi tiếp tục dự án</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Thiếu <code>data/</code>, <code>runs/</code>, trọng số</td>
+<td>Chưa chạy demo hay xác minh số liệu được</td>
+<td>Chuẩn bị dữ liệu và lưu các run/metrics cần thiết</td>
+</tr>
+<tr>
+<td>README/script nhắc <code>full_videos.csv</code>, <code>full_videos_cam1.csv</code>, <code>gmdcsa24_binary.csv</code>; file chưa có và URFD CLI chỉ ghi <code>segments.csv</code></td>
+<td>Quy trình trích pose toàn video/tổng quát hóa còn bước thủ công</td>
+<td>Viết bước tạo CSV rõ ràng hoặc bổ sung tùy chọn xuất danh sách toàn video</td>
+</tr>
+<tr>
+<td>Báo cáo có run chưa nằm trong script cải tiến</td>
+<td>Chưa tái hiện hết báo cáo bằng script hiện tại</td>
+<td>Bổ sung lệnh cho E/G/I, H7/H8 và biến thể tổng quát hóa <code>best</code></td>
+</tr>
+<tr>
+<td>Một số run chỉ bật nhiễu nhưng phần diễn giải nói về lật/nhiễu nói chung</td>
+<td>Khó biết thao tác nào thực sự đóng góp</td>
+<td>Ghi chính xác tham số augmentation theo từng run</td>
+</tr>
+<tr>
+<td>Nhánh không chuẩn hóa còn đổi số khớp</td>
+<td>Tác động chuẩn hóa bị trộn với tác động chọn khớp</td>
+<td>So sánh các norm trên cùng một layout khớp</td>
+</tr>
+<tr>
+<td>Matplotlib chưa khai báo trực tiếp</td>
+<td>Cài package chưa chắc chạy được script báo cáo</td>
+<td>Thêm nhóm dependency báo cáo</td>
+</tr>
+<tr>
+<td>Notebook trích vào <code>urfd_m</code> nhưng train vẫn dùng <code>urfd</code></td>
+<td>Có thể train nhầm pose cũ</td>
+<td>Dùng một biến thư mục pose chung cho các bước</td>
+</tr>
+<tr>
+<td>Package chỉ khai báo <code>falldet</code>; cấu hình nằm ngoài package và đường dẫn mặc định tương đối</td>
+<td>Cài wheel/chạy ngoài thư mục gốc có thể thiếu cấu hình</td>
+<td>Đóng gói config hoặc yêu cầu đường dẫn cấu hình tường minh</td>
+</tr>
+</tbody></table></div>
+<p>Các nhận xét này là kết quả đọc mã, không phải khẳng định các lượt chạy cũ chưa từng được thực hiện. File cấu hình và metrics gốc sẽ giúp xác nhận thiết lập thực sự của từng run.</p>
+<h3>17.2. Các giới hạn về cách xử lý</h3>
+<p><strong>Một người mỗi luồng.</strong> Có nhiều người thì chỉ một người được chọn. Không có bộ đệm hành động và cảnh báo riêng cho từng ID.</p>
+<p><strong>Mất pose vẫn có đầu vào.</strong> Khung không thấy người được điền 0, sau đó có thể nội suy/lấy mẫu lại và đưa vào mạng. Chưa có ngưỡng chất lượng chuỗi để từ chối dự đoán khi quá thiếu dữ liệu.</p>
+<p><strong>Độ dài theo khung chưa bảo đảm cùng thời gian thật.</strong> Dataset resample chuỗi nhưng không dùng <code>fps</code> để chuẩn hóa toàn bộ động học. Cửa sổ và các đặc trưng chênh lệch cần được kiểm soát thời lượng nếu kết hợp nguồn fps khác nhau.</p>
+<p><strong>Chia group không đồng nghĩa chia theo người trong URFD.</strong> Group chính là chuỗi video; mã không có ID người URFD để bảo đảm người test chưa xuất hiện ở train. OmniFall có thể dùng subject group hoặc split chính thức nếu dữ liệu cung cấp.</p>
+<p><strong>Các tỷ lệ theo cửa sổ chưa phải chỉ số vận hành cảnh báo.</strong> Chưa có đánh giá sự kiện liên tục, thời gian từ lúc ngã đến lúc báo hoặc số cảnh báo nhầm mỗi giờ. Nhiều cửa sổ của cùng một cú ngã cùng được tính là nhiều mẫu.</p>
+<p><strong>Huấn luyện cần dữ liệu hợp lệ.</strong> Một số trường hợp như train rỗng, test rỗng, số nhóm quá ít cho số fold, epoch bằng 0 hoặc stride không hợp lệ chưa được kiểm tra thông báo lỗi rõ từ đầu. Người chạy cần chuẩn bị cấu hình/dataset phù hợp.</p>
+<p><strong>Độ tái lập chưa được khóa toàn bộ.</strong> Mã có seed cho chia tập, PyTorch và augmentation, nhưng chưa có lockfile phiên bản thư viện hoặc thiết lập deterministic đầy đủ cho mọi backend GPU. Cùng seed chưa đủ bảo đảm trọng số giống từng bit trên mọi máy.</p>
+<h3>17.3. Đã có và chưa có</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Đã có trong mã</th>
+<th>Chưa có trong bản dự án hiện tại</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chuẩn bị URFD, tích hợp nhãn OmniFall</td>
+<td>Pipeline FDD hoàn chỉnh</td>
+</tr>
+<tr>
+<td>YOLO Pose và nhập AlphaPose</td>
+<td>Backend chạy OpenPose trực tiếp</td>
+</tr>
+<tr>
+<td>Tiền xử lý dùng chung train/evaluate/demo</td>
+<td>Chuẩn hóa thời gian vật lý đầy đủ giữa mọi nguồn</td>
+</tr>
+<tr>
+<td>Nhiều bộ phân loại, kiểm định chéo</td>
+<td>Theo dõi/phân loại nhiều người đồng thời</td>
+</tr>
+<tr>
+<td>Đánh giá chéo dataset, tổng hợp metrics</td>
+<td>Chỉ số sự kiện ngã và báo nhầm/giờ tự động</td>
+</tr>
+<tr>
+<td>Demo OpenCV, lưu video có chú thích</td>
+<td>Web/API, lưu lịch sử sự kiện, gửi thông báo</td>
+</tr>
+<tr>
+<td>Lưu và nạp mô hình suy luận</td>
+<td>Resume huấn luyện đầy đủ từ optimizer/epoch</td>
+</tr>
+</tbody></table></div>
+<p><a id="s18"></a></p>
+<h2>18. Quy trình sử dụng và thứ tự nên đọc mã</h2>
+<h3>18.1. Luồng tối thiểu để chạy từ đầu</h3>
+<p>Các lệnh dưới mô tả luồng đã có trong mã; cần cài đủ dependency trước. Trên Windows có thể chạy các lệnh Python trong PowerShell. Các file <code>.sh</code> cần Bash với môi trường Python tương ứng.</p>
+<pre><code class="language-powershell"># 1. Cài package trong môi trường Python đã có torch/torchvision phù hợp
+python -m pip install -e &quot;.[dev]&quot;
+
+# 2. Kiểm tra kỹ thuật bằng dữ liệu giả
+python -m pytest
+
+# 3. Tải URFD và tạo danh sách cửa sổ
+python -m falldet.urfd --out data/urfd
+
+# 4. Trích pose; dùng bản nhỏ để thử trước trên CPU
+python -m falldet.extract_poses --videos data/urfd/videos --segments data/urfd/segments.csv --out data/poses/urfd --weights yolo11n-pose.pt --resize-width 0 --device cpu
+
+# 5. Train một GRU nhỏ, ví dụ cấu hình nghiên cứu trong dự án
+python -m falldet.train --out runs/gru128 model.name=gru model.gru.hidden=128 train.lr=0.001 train.epochs=200
+
+# 6. Đánh giá trên split test đã lưu
+python -m falldet.evaluate --run runs/gru128
+
+# 7. Demo bằng webcam
+python -m falldet.demo --run runs/gru128 --source 0 --weights yolo11n-pose.pt
+</code></pre>
+<p>Ví dụ kiểm định chéo và tổng hợp, sau khi pose đã sẵn sàng:</p>
+<pre><code class="language-powershell">python -m falldet.cv --out runs/cv/gru128 --folds 5 model.name=gru model.gru.hidden=128 train.lr=0.001 train.epochs=200
+python -m falldet.summarize runs/cv --csv runs/cv/results.csv
+</code></pre>
+<p>Các ví dụ này chưa được thực thi trong lần lập báo cáo. Chúng dùng dữ liệu và chức năng có trong luồng chính, không tự tạo các CSV toàn video còn thiếu nêu ở mục 17.</p>
+<h3>18.2. Nếu muốn hiểu mã theo trình tự</h3>
+<ol>
+<li>Đọc <code>configs/default.yaml</code> để biết bài toán và các tham số đang dùng.</li>
+<li>Đọc <code>urfd.py</code> để hiểu “một mẫu” và nhãn ngã được tạo thế nào.</li>
+<li>Đọc <code>pose.py</code> và <code>extract_poses.py</code> để hiểu hình ảnh biến thành tọa độ ra sao.</li>
+<li>Đọc <code>constants.py</code> và <code>preprocess.py</code> để hiểu mỗi số vào mạng mang ý nghĩa gì.</li>
+<li>Đọc <code>dataset.py</code> để hiểu nhóm và cách tránh rò rỉ giữa các tập.</li>
+<li>Đọc <code>models.py</code>, rồi <code>train.py</code> để hiểu mô hình học và checkpoint được chọn thế nào.</li>
+<li>Đọc <code>metrics.py</code>, <code>evaluate.py</code>, <code>cv.py</code> để hiểu các con số đo điều gì.</li>
+<li>Đọc <code>demo.py</code> để hiểu xác suất phân loại được biến thành cảnh báo ra sao.</li>
+<li>Đọc các script và <code>BAO_CAO.md</code> để nối từng thí nghiệm với kết quả được ghi.</li>
+</ol>
+<h3>18.3. Bảng tra nhanh theo nhu cầu thay đổi</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Muốn thay đổi</th>
+<th>Nơi cần xem</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ngã được định nghĩa thế nào</td>
+<td><code>urfd.window_label</code>, <code>omnifall.LABEL_MAPS</code></td>
+</tr>
+<tr>
+<td>Số khung, cách chuẩn hóa, thêm chuyển động</td>
+<td><code>preprocess.py</code>, phần <code>preprocess</code> trong YAML</td>
+</tr>
+<tr>
+<td>Người nào trong ảnh được theo dõi</td>
+<td><code>pose.select_person</code></td>
+</tr>
+<tr>
+<td>Chất lượng/tốc độ trích khung xương</td>
+<td>Tham số YOLO và <code>extract_poses.py</code></td>
+</tr>
+<tr>
+<td>Tỷ lệ train/test, group</td>
+<td><code>dataset.py</code>, <code>cv.py</code>, phần <code>data</code> trong YAML</td>
+</tr>
+<tr>
+<td>Kiến trúc hoặc kích thước mô hình</td>
+<td><code>models.py</code>, phần <code>model</code> trong YAML</td>
+</tr>
+<tr>
+<td>Epoch, batch, loss, optimizer, checkpoint</td>
+<td><code>train.py</code>, phần <code>train</code> trong YAML</td>
+</tr>
+<tr>
+<td>Ngưỡng ngã, số lần liên tiếp, thời gian giữ cảnh báo</td>
+<td><code>demo.py</code></td>
+</tr>
+<tr>
+<td>Bảng kết quả nhiều run</td>
+<td><code>summarize.py</code></td>
+</tr>
+<tr>
+<td>Nội dung báo cáo kết quả và hình</td>
+<td><code>scripts/make_report.py</code></td>
+</tr>
+</tbody></table></div>
+<p>Phần mã đã tương đối đầy đủ cho một vòng nghiên cứu: chuẩn bị dữ liệu, trích pose, thử mô hình, đánh giá và demo. Trước khi dùng các kết quả để kết luận hiệu năng thực tế, bước cần hoàn thiện rõ nhất là phục hồi dữ liệu/metrics, đồng bộ lệnh tái hiện và đo cảnh báo trên video liên tục.</p>
+<footer>Báo cáo được lập bằng cách đọc mã nguồn. Kết quả thực nghiệm trích từ báo cáo có sẵn và chưa được chạy lại trong lần phân tích này.</footer></main>
+</body></html>

@@ -1,0 +1,60 @@
+classes:
+- fall
+- no_fall
+data:
+  real_dir: D:\fall-detection-main\data\poses\omnifall\staged_3ds
+  split: predefined
+  seed: 42
+  cache_preprocess: false
+preprocess:
+  seq_len: 100
+  joints: body15
+  interpolate: false
+  max_missing: 0.67
+  norm_mode: torso
+  rp_size:
+  - 640
+  - 480
+  rp_scale: true
+  use_conf: true
+  extra:
+  - hip_dy
+  - hip_vy_norm
+  - neck_vy_norm
+  - aspect_iso
+  - torso_iso
+  - torso_ratio
+  - torso_ratio_v
+  conf_thr: 0.3
+augment:
+  enabled: true
+  flip_prob: 0.5
+  crop_min: 0.85
+  noise_std: 0.015
+  joint_drop_prob: 0.08
+  scale_range:
+  - 0.8
+  - 1.25
+model:
+  name: lstm
+  lstm:
+    hidden: 64
+    dropout: 0.25
+    pooling: meanmax
+    layer_norm: true
+    init_weights: true
+  architecture_version: 2
+train:
+  epochs: 80
+  batch_size: 64
+  weight_decay: 0.0005
+  grad_clip: 1.0
+  device: cpu
+  optimizer: adamw
+  selection_metric: fall_f1
+  selection_tiebreak: loss
+  early_stopping_patience: 18
+  log_every: 10
+  decision_threshold: 0.5
+  lr: 0.001
+  class_weights: sqrt

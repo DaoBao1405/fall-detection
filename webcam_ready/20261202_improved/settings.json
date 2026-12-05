@@ -1,0 +1,39 @@
+{
+  "bundle_version": 4,
+  "date": "2026-12-02",
+  "default_model": "lstm",
+  "ensemble_members": ["lstm", "transformer", "tcn"],
+  "pose_weights": "pose/yolo11n-pose_fp16_480_openvino_model",
+  "pose_device": "intel:gpu",
+  "pose_imgsz": 480,
+  "device": "cpu",
+  "torch_threads": 2,
+  "source": "0",
+  "stride": 5,
+  "consecutive": 2,
+  "hold_sec": 3.0,
+  "ema_alpha": 0.65,
+  "reset_thr": 0.4,
+  "high_suspected_thr": 0.75,
+  "high_suspected_hold": 10.0,
+  "warmup_frames": 100,
+  "window_sec": 3.3,
+  "predict_sec": 0.2,
+  "target_fps": 30,
+  "timing": "capture timestamps; linear interpolation across small gaps (<=0.25s) on a uniform 100-step grid",
+  "quality_gate": true,
+  "models": {
+    "transformer": {
+      "run": "models/transformer",
+      "threshold": 0.5
+    },
+    "lstm": {
+      "run": "models/lstm",
+      "threshold": 0.5
+    },
+    "tcn": {
+      "run": "models/tcn",
+      "threshold": 0.5
+    }
+  }
+}
